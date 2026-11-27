@@ -1,0 +1,7 @@
+Batch,Full dataset,Changed records,Duplicate IDs,Missing/invalid cells,Records avoided (%)
+B1,1000,120,10,48,88.0
+B2,2000,180,10,48,91.0
+B3,3000,250,10,48,91.7
+B4,4000,320,10,48,92.0
+B5,5000,410,10,48,91.8
+B6,6000,500,10,48,91.7

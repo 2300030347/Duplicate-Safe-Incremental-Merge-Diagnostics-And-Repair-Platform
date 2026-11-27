@@ -1,0 +1,1019 @@
+record_id,gender,race/ethnicity,parental level of education,lunch,test preparation course,math score,reading score,writing score,update_date
+REC00001,female,group D,some high school,standard,none,75.0,88.0,84,2026-01-01 00:00:00
+REC00002,female,group C,bachelor's degree,free/reduced,none,64.0,80.0,81,2026-01-01 01:00:00
+REC00003,female,group B,some high school,standard,none,75.0,81.0,81,2026-01-01 02:00:00
+REC00004,male,group C,high school,standard,none,72.0,58.0,53,2026-01-01 03:00:00
+REC00005,female,group A,some high school,free/reduced,none,49.0,61.0,52,2026-01-01 04:00:00
+REC00006,male,group B,high school,standard,completed,54.0,51.0,48,2026-01-01 05:00:00
+REC00007,female,group C,some college,standard,none,75.0,82.0,84,2026-01-01 06:00:00
+REC00008,female,group A,bachelor's degree,standard,none,61.0,74.0,72,2026-01-01 07:00:00
+REC00009,female,group D,some college,free/reduced,none,67.0,83.0,79,2026-01-01 08:00:00
+REC00010,female,group B,some college,standard,none,81.0,88.0,94,2026-01-01 09:00:00
+REC00011,male,group C,some high school,free/reduced,completed,58.0,63.0,62,2026-01-01 10:00:00
+REC00012,female,group C,some college,standard,completed,66.0,84.0,79,2026-01-01 11:00:00
+REC00013,male,group C,master's degree,standard,none,69.0,59.0,61,2026-01-01 12:00:00
+REC00014,female,group D,some high school,standard,none,50.0,60.0,56,2026-01-01 13:00:00
+REC00015,female,group C,associate's degree,standard,completed,98.0,98.0,97,2026-01-01 14:00:00
+REC00016,female,group E,some high school,free/reduced,none,74.0,81.0,79,2026-01-01 15:00:00
+REC00017,female,group B,some high school,standard,completed,56.0,63.0,64,2026-01-01 16:00:00
+REC00018,male,group D,master's degree,standard,none,84.0,84.0,76,2026-01-01 17:00:00
+REC00019,female,group C,associate's degree,standard,none,68.0,79.0,75,2026-01-01 18:00:00
+REC00020,female,group C,some college,free/reduced,completed,66.0,87.0,87,2026-01-01 19:00:00
+REC00021,female,group D,master's degree,standard,none,76.0,81.0,84,2026-01-01 20:00:00
+REC00022,male,group E,some college,standard,none,86.0,79.0,73,2026-01-01 21:00:00
+REC00023,female,group E,high school,standard,none,52.0,52.0,49,2026-01-01 22:00:00
+REC00024,male,group E,associate's degree,free/reduced,none,66.0,58.0,54,2026-01-01 23:00:00
+REC00025,female,group B,master's degree,standard,none,79.0,92.0,86,2026-01-02 00:00:00
+REC00026,female,group E,high school,standard,completed,76.0,81.0,82,2026-01-02 01:00:00
+REC00027,female,group A,some college,free/reduced,none,51.0,67.0,57,2026-01-02 02:00:00
+REC00028,male,group E,some college,free/reduced,completed,51.0,54.0,53,2026-01-02 03:00:00
+REC00029,male,group E,some high school,free/reduced,completed,80.0,85.0,82,2026-01-02 04:00:00
+REC00030,female,group B,associate's degree,standard,none,75.0,85.0,78,2026-01-02 05:00:00
+REC00031,female,group C,some college,free/reduced,completed,66.0,87.0,87,2026-01-02 06:00:00
+REC00032,male,group D,high school,standard,none,59.0,52.0,56,2026-01-02 07:00:00
+REC00033,male,group C,high school,standard,none,73.0,81.0,73,2026-01-02 08:00:00
+REC00034,male,group E,associate's degree,standard,none,55.0,47.0,42,2026-01-02 09:00:00
+REC00035,male,group C,high school,free/reduced,none,56.0,74.0,61,2026-01-02 10:00:00
+REC00036,female,group C,associate's degree,standard,none,71.0,82.0,73,2026-01-02 11:00:00
+REC00037,male,group B,high school,standard,completed,54.0,51.0,48,2026-01-02 12:00:00
+REC00038,female,group C,some high school,standard,none,67.0,71.0,78,2026-01-02 13:00:00
+REC00039,female,group C,some high school,standard,completed,87.0,94.0,95,2026-01-02 14:00:00
+REC00040,male,group B,high school,standard,none,81.0,62.0,67,2026-01-02 15:00:00
+REC00041,female,group C,bachelor's degree,standard,completed,98.0,98.0,98,2026-01-02 16:00:00
+REC00042,female,group D,some college,free/reduced,completed,54.0,61.0,67,2026-01-02 17:00:00
+REC00043,female,group E,bachelor's degree,standard,completed,81.0,83.0,84,2026-01-02 18:00:00
+REC00044,female,group C,some college,standard,none,61.0,73.0,72,2026-01-02 19:00:00
+REC00045,female,group C,some college,standard,none,62.0,74.0,76,2026-01-02 20:00:00
+REC00046,female,group D,bachelor's degree,standard,none,91.0,98.0,98,2026-01-02 21:00:00
+REC00047,female,group C,some high school,standard,completed,69.0,76.0,79,2026-01-02 22:00:00
+REC00048,male,group D,some high school,standard,completed,90.0,76.0,77,2026-01-02 23:00:00
+REC00049,female,group C,some high school,standard,completed,72.0,84.0,78,2026-01-03 00:00:00
+REC00050,female,group A,some college,standard,completed,74.0,81.0,84,2026-01-03 01:00:00
+REC00051,male,group B,some college,standard,completed,71.0,79.0,79,2026-01-03 02:00:00
+REC00052,female,group C,master's degree,standard,completed,71.0,86.0,87,2026-01-03 03:00:00
+REC00053,female,group D,some high school,free/reduced,none,29.0,36.0,34,2026-01-03 04:00:00
+REC00054,female,group D,associate's degree,free/reduced,none,28.0,33.0,40,2026-01-03 05:00:00
+REC00055,female,group D,some college,free/reduced,completed,61.0,80.0,78,2026-01-03 06:00:00
+REC00056,male,group B,some college,free/reduced,completed,61.0,67.0,68,2026-01-03 07:00:00
+REC00057,female,group A,some high school,standard,completed,94.0,98.0,99,2026-01-03 08:00:00
+REC00058,male,group D,some high school,standard,none,64.0,69.0,63,2026-01-03 09:00:00
+REC00059,female,group C,associate's degree,standard,completed,61.0,75.0,74,2026-01-03 10:00:00
+REC00060,female,group C,some high school,free/reduced,completed,31.0,42.0,46,2026-01-03 11:00:00
+REC00061,male,group D,high school,standard,none,74.0,68.0,68,2026-01-03 12:00:00
+REC00062,male,group B,some college,free/reduced,none,57.0,57.0,49,2026-01-03 13:00:00
+REC00063,male,group C,high school,standard,completed,71.0,60.0,55,2026-01-03 14:00:00
+REC00064,male,group C,some college,standard,none,65.0,65.0,62,2026-01-03 15:00:00
+REC00065,female,group D,master's degree,standard,completed,72.0,73.0,76,2026-01-03 16:00:00
+REC00066,female,group C,some college,standard,none,84.0,92.0,96,2026-01-03 17:00:00
+REC00067,male,group D,some college,standard,none,90.0,79.0,79,2026-01-03 18:00:00
+REC00068,male,group E,some college,standard,none,86.0,79.0,73,2026-01-03 19:00:00
+REC00069,male,group E,some high school,standard,none,32.0,28.0,24,2026-01-03 20:00:00
+REC00070,male,group C,some college,standard,none,93.0,76.0,78,2026-01-03 21:00:00
+REC00071,female,group E,associate's degree,free/reduced,completed,59.0,70.0,75,2026-01-03 22:00:00
+REC00072,female,group C,bachelor's degree,standard,none,79.0,90.0,89,2026-01-03 23:00:00
+REC00073,female,group E,some college,standard,none,73.0,72.0,78,2026-01-04 00:00:00
+REC00074,female,group A,bachelor's degree,standard,none,53.0,51.0,53,2026-01-04 01:00:00
+REC00075,male,group E,some college,standard,completed,87.0,77.0,70,2026-01-04 02:00:00
+REC00076,female,group D,bachelor's degree,standard,completed,73.0,78.0,85,2026-01-04 03:00:00
+REC00077,male,group C,high school,standard,none,73.0,62.0,63,2026-01-04 04:00:00
+REC00078,female,group C,some college,standard,none,74.0,74.0,73,2026-01-04 05:00:00
+REC00079,male,group B,bachelor's degree,free/reduced,none,50.0,53.0,48,2026-01-04 06:00:00
+REC00080,male,group D,associate's degree,standard,completed,83.0,74.0,79,2026-01-04 07:00:00
+REC00081,male,group C,master's degree,free/reduced,completed,74.0,68.0,74,2026-01-04 08:00:00
+REC00082,male,group D,associate's degree,free/reduced,none,77.0,68.0,75,2026-01-04 09:00:00
+REC00083,male,group B,associate's degree,free/reduced,completed,84.0,80.0,76,2026-01-04 10:00:00
+REC00084,male,group A,bachelor's degree,standard,none,66.0,62.0,60,2026-01-04 11:00:00
+REC00085,female,group C,some high school,standard,completed,46.0,53.0,57,2026-01-04 12:00:00
+REC00086,female,group E,bachelor's degree,standard,completed,81.0,83.0,84,2026-01-04 13:00:00
+REC00087,female,group E,some college,standard,completed,65.0,74.0,72,2026-01-04 14:00:00
+REC00088,male,group D,bachelor's degree,standard,completed,69.0,63.0,70,2026-01-04 15:00:00
+REC00089,male,group B,high school,standard,completed,78.0,64.0,62,2026-01-04 16:00:00
+REC00090,male,group A,bachelor's degree,standard,none,66.0,62.0,60,2026-01-04 17:00:00
+REC00091,male,group C,some college,free/reduced,completed,52.0,50.0,55,2026-01-04 18:00:00
+REC00092,female,group C,some college,standard,none,75.0,78.0,80,2026-01-04 19:00:00
+REC00093,male,group C,some high school,standard,none,66.0,60.0,53,2026-01-04 20:00:00
+REC00094,female,group C,associate's degree,free/reduced,none,59.0,80.0,69,2026-01-04 21:00:00
+REC00095,male,group D,associate's degree,standard,completed,69.0,56.0,65,2026-01-04 22:00:00
+REC00096,male,group B,bachelor's degree,free/reduced,none,90.0,77.0,78,2026-01-04 23:00:00
+REC00097,male,group C,associate's degree,standard,none,86.0,82.0,82,2026-01-05 00:00:00
+REC00098,male,group B,high school,standard,none,64.0,57.0,56,2026-01-05 01:00:00
+REC00099,female,group B,high school,free/reduced,completed,69.0,82.0,83,2026-01-05 02:00:00
+REC00100,male,group D,some college,standard,completed,73.0,63.0,71,2026-01-05 03:00:00
+REC00101,male,group A,bachelor's degree,standard,none,66.0,62.0,60,2026-01-05 04:00:00
+REC00102,female,group B,bachelor's degree,free/reduced,none,80.0,81.0,78,2026-01-05 05:00:00
+REC00103,female,group C,some college,standard,none,75.0,78.0,80,2026-01-05 06:00:00
+REC00104,male,group B,some college,free/reduced,none,42.0,45.0,41,2026-01-05 07:00:00
+REC00105,male,group D,high school,standard,none,72.0,72.0,72,2026-01-05 08:00:00
+REC00106,female,group E,some high school,free/reduced,none,74.0,81.0,79,2026-01-05 09:00:00
+REC00107,female,group D,associate's degree,free/reduced,none,48.0,58.0,59,2026-01-05 10:00:00
+REC00108,male,group D,associate's degree,standard,none,82.0,65.0,65,2026-01-05 11:00:00
+REC00109,female,group C,high school,standard,none,65.0,71.0,76,2026-01-05 12:00:00
+REC00110,male,group A,bachelor's degree,free/reduced,none,64.0,74.0,67,2026-01-05 13:00:00
+REC00111,female,group E,high school,standard,completed,61.0,65.0,77,2026-01-05 14:00:00
+REC00112,female,group D,associate's degree,free/reduced,none,48.0,58.0,59,2026-01-05 15:00:00
+REC00113,female,group C,some college,free/reduced,none,34.0,41.0,35,2026-01-05 16:00:00
+REC00114,female,group E,bachelor's degree,standard,none,98.0,98.0,98,2026-01-05 17:00:00
+REC00115,female,group B,some high school,standard,none,84.0,84.0,82,2026-01-05 18:00:00
+REC00116,male,group B,high school,free/reduced,none,65.0,50.0,49,2026-01-05 19:00:00
+REC00117,female,group D,some high school,free/reduced,none,52.0,66.0,61,2026-01-05 20:00:00
+REC00118,male,group D,some college,standard,completed,73.0,63.0,71,2026-01-05 21:00:00
+REC00119,male,group C,associate's degree,standard,none,87.0,78.0,73,2026-01-05 22:00:00
+REC00120,female,group E,bachelor's degree,standard,completed,97.0,98.0,98,2026-01-05 23:00:00
+REC00121,male,group D,some high school,standard,completed,89.0,88.0,82,2026-01-06 00:00:00
+REC00122,male,group C,some college,standard,none,73.0,74.0,61,2026-01-06 01:00:00
+REC00123,female,group B,some high school,standard,none,73.0,79.0,79,2026-01-06 02:00:00
+REC00124,female,group C,high school,standard,none,63.0,69.0,74,2026-01-06 03:00:00
+REC00125,female,group B,bachelor's degree,standard,none,97.0,97.0,96,2026-01-06 04:00:00
+REC00126,male,group B,associate's degree,standard,none,48.0,43.0,45,2026-01-06 05:00:00
+REC00127,female,group E,master's degree,standard,none,62.0,68.0,68,2026-01-06 06:00:00
+REC00128,male,group D,some college,standard,none,60.0,63.0,59,2026-01-06 07:00:00
+REC00129,female,group E,high school,standard,none,74.0,81.0,71,2026-01-06 08:00:00
+REC00130,male,group D,some high school,standard,none,84.0,84.0,80,2026-01-06 09:00:00
+REC00131,male,group B,associate's degree,standard,none,48.0,43.0,45,2026-01-06 10:00:00
+REC00132,male,group D,some college,free/reduced,none,77.0,62.0,64,2026-01-06 11:00:00
+REC00133,female,group C,bachelor's degree,standard,none,65.0,72.0,74,2026-01-06 12:00:00
+REC00134,male,group D,some high school,standard,none,73.0,66.0,62,2026-01-06 13:00:00
+REC00135,female,group B,high school,standard,none,42.0,52.0,51,2026-01-06 14:00:00
+REC00136,male,group B,associate's degree,standard,none,80.0,76.0,64,2026-01-06 15:00:00
+REC00137,female,group E,some college,standard,none,76.0,78.0,80,2026-01-06 16:00:00
+REC00138,female,group D,some college,standard,none,69.0,74.0,74,2026-01-06 17:00:00
+REC00139,female,group C,bachelor's degree,standard,completed,77.0,94.0,95,2026-01-06 18:00:00
+REC00140,male,group D,associate's degree,standard,none,75.0,68.0,64,2026-01-06 19:00:00
+REC00141,male,group B,some high school,standard,completed,79.0,85.0,86,2026-01-06 20:00:00
+REC00142,male,group E,high school,standard,completed,87.0,91.0,81,2026-01-06 21:00:00
+REC00143,female,group C,some high school,standard,completed,85.0,92.0,93,2026-01-06 22:00:00
+REC00144,female,group D,high school,free/reduced,completed,52.0,57.0,56,2026-01-06 23:00:00
+REC00145,female,group D,associate's degree,free/reduced,none,55.0,76.0,76,2026-01-07 00:00:00
+REC00146,male,group E,some high school,standard,none,82.0,67.0,61,2026-01-07 01:00:00
+REC00147,male,group E,some college,standard,none,97.0,87.0,82,2026-01-07 02:00:00
+REC00148,male,group E,some high school,standard,none,92.0,87.0,78,2026-01-07 03:00:00
+REC00149,female,group D,bachelor's degree,free/reduced,none,78.0,90.0,93,2026-01-07 04:00:00
+REC00150,male,group D,some college,standard,completed,58.0,59.0,58,2026-01-07 05:00:00
+REC00151,female,group B,bachelor's degree,standard,none,97.0,97.0,96,2026-01-07 06:00:00
+REC00152,male,group D,high school,standard,none,45.0,48.0,46,2026-01-07 07:00:00
+REC00153,female,group C,high school,standard,none,44.0,61.0,52,2026-01-07 08:00:00
+REC00154,female,group E,bachelor's degree,standard,none,65.0,73.0,75,2026-01-07 09:00:00
+REC00155,male,group C,some high school,standard,none,73.0,66.0,66,2026-01-07 10:00:00
+REC00156,male,group C,some high school,standard,none,73.0,66.0,63,2026-01-07 11:00:00
+REC00157,male,group B,some high school,standard,none,72.0,68.0,67,2026-01-07 12:00:00
+REC00158,male,group C,master's degree,free/reduced,none,61.0,67.0,66,2026-01-07 13:00:00
+REC00159,female,group B,some high school,standard,none,82.0,82.0,80,2026-01-07 14:00:00
+REC00160,female,group C,associate's degree,standard,completed,52.0,59.0,62,2026-01-07 15:00:00
+REC00161,male,group C,high school,free/reduced,none,62.0,55.0,55,2026-01-07 16:00:00
+REC00162,male,group D,associate's degree,standard,none,80.0,63.0,63,2026-01-07 17:00:00
+REC00163,male,group D,associate's degree,standard,completed,87.0,84.0,85,2026-01-07 18:00:00
+REC00164,male,group B,associate's degree,standard,completed,65.0,65.0,63,2026-01-07 19:00:00
+REC00165,male,group C,associate's degree,standard,none,74.0,73.0,67,2026-01-07 20:00:00
+REC00166,female,group C,high school,standard,none,72.0,80.0,83,2026-01-07 21:00:00
+REC00167,female,group E,high school,standard,none,75.0,86.0,79,2026-01-07 22:00:00
+REC00168,male,group C,high school,free/reduced,completed,53.0,51.0,51,2026-01-07 23:00:00
+REC00169,female,group C,bachelor's degree,standard,none,83.0,93.0,95,2026-01-08 00:00:00
+REC00170,male,group D,some college,standard,none,44.0,54.0,53,2026-01-08 01:00:00
+REC00171,female,group D,master's degree,standard,none,87.0,100.0,100,2026-01-08 02:00:00
+REC00172,female,group C,bachelor's degree,standard,none,65.0,72.0,74,2026-01-08 03:00:00
+REC00173,male,group D,bachelor's degree,standard,none,75.0,73.0,74,2026-01-08 04:00:00
+REC00174,female,group B,some high school,free/reduced,completed,74.0,90.0,88,2026-01-08 05:00:00
+REC00175,female,group C,associate's degree,standard,completed,75.0,82.0,90,2026-01-08 06:00:00
+REC00176,male,group B,some college,free/reduced,none,54.0,54.0,45,2026-01-08 07:00:00
+REC00177,female,group C,associate's degree,standard,completed,96.0,96.0,99,2026-01-08 08:00:00
+REC00178,female,group E,some college,free/reduced,completed,75.0,88.0,85,2026-01-08 09:00:00
+REC00179,male,group D,master's degree,standard,none,85.0,84.0,89,2026-01-08 10:00:00
+REC00180,female,group B,associate's degree,standard,completed,94.0,87.0,92,2026-01-08 11:00:00
+REC00181,male,group D,some college,standard,completed,85.0,81.0,85,2026-01-08 12:00:00
+REC00182,female,group B,associate's degree,standard,completed,59.0,70.0,66,2026-01-08 13:00:00
+REC00183,female,group D,some college,free/reduced,completed,59.0,78.0,76,2026-01-08 14:00:00
+REC00184,female,group C,associate's degree,standard,completed,75.0,82.0,90,2026-01-08 15:00:00
+REC00185,male,group D,high school,standard,completed,68.0,64.0,66,2026-01-08 16:00:00
+REC00186,male,group D,some college,free/reduced,none,69.0,66.0,60,2026-01-08 17:00:00
+REC00187,male,group C,high school,free/reduced,completed,53.0,51.0,51,2026-01-08 18:00:00
+REC00188,male,group C,associate's degree,standard,completed,87.0,100.0,95,2026-01-08 19:00:00
+REC00189,male,group B,some college,standard,none,54.0,52.0,51,2026-01-08 20:00:00
+REC00190,male,group D,some high school,free/reduced,none,56.0,54.0,52,2026-01-08 21:00:00
+REC00191,female,group C,some high school,free/reduced,completed,29.0,40.0,44,2026-01-08 22:00:00
+REC00192,male,group D,some college,standard,none,67.0,64.0,70,2026-01-08 23:00:00
+REC00193,female,group C,master's degree,free/reduced,none,40.0,58.0,54,2026-01-09 00:00:00
+REC00194,male,group B,some high school,standard,completed,85.0,84.0,78,2026-01-09 01:00:00
+REC00195,male,group C,high school,standard,none,75.0,81.0,71,2026-01-09 02:00:00
+REC00196,female,group D,associate's degree,standard,none,71.0,71.0,74,2026-01-09 03:00:00
+REC00197,female,group B,high school,standard,completed,69.0,76.0,74,2026-01-09 04:00:00
+REC00198,female,group D,some high school,standard,none,51.0,63.0,61,2026-01-09 05:00:00
+REC00199,female,group B,some high school,free/reduced,none,24.0,38.0,27,2026-01-09 06:00:00
+REC00200,female,group D,some high school,free/reduced,none,48.0,54.0,53,2026-01-09 07:00:00
+REC00201,male,group C,high school,standard,completed,69.0,58.0,53,2026-01-09 08:00:00
+REC00202,female,group C,bachelor's degree,free/reduced,none,67.0,75.0,72,2026-01-09 09:00:00
+REC00203,male,group D,high school,standard,completed,68.0,64.0,66,2026-01-09 10:00:00
+REC00204,male,group C,high school,free/reduced,none,66.0,66.0,59,2026-01-09 11:00:00
+REC00205,male,group D,associate's degree,free/reduced,none,53.0,54.0,48,2026-01-09 12:00:00
+REC00206,male,group D,some high school,free/reduced,none,59.0,42.0,41,2026-01-09 13:00:00
+REC00207,male,group D,some college,standard,none,60.0,63.0,59,2026-01-09 14:00:00
+REC00208,female,group B,bachelor's degree,standard,none,75.0,84.0,80,2026-01-09 15:00:00
+REC00209,female,group E,high school,standard,none,99.0,93.0,90,2026-01-09 16:00:00
+REC00210,female,group A,some college,standard,completed,72.0,79.0,82,2026-01-09 17:00:00
+REC00211,male,group C,some college,standard,completed,79.0,79.0,78,2026-01-09 18:00:00
+REC00212,male,group C,associate's degree,standard,completed,73.0,78.0,72,2026-01-09 19:00:00
+REC00213,female,group C,master's degree,free/reduced,none,52.0,65.0,61,2026-01-09 20:00:00
+REC00214,male,group B,associate's degree,standard,none,81.0,73.0,72,2026-01-09 21:00:00
+REC00215,male,group C,associate's degree,standard,none,92.0,79.0,84,2026-01-09 22:00:00
+REC00216,female,group D,associate's degree,free/reduced,none,47.0,53.0,58,2026-01-09 23:00:00
+REC00217,female,group E,master's degree,standard,none,62.0,68.0,68,2026-01-10 00:00:00
+REC00218,male,group B,some high school,standard,completed,65.0,66.0,62,2026-01-10 01:00:00
+REC00219,male,group C,high school,standard,completed,86.0,81.0,80,2026-01-10 02:00:00
+REC00220,female,group A,high school,free/reduced,completed,34.0,48.0,41,2026-01-10 03:00:00
+REC00221,male,group D,some college,standard,completed,65.0,77.0,74,2026-01-10 04:00:00
+REC00222,male,group C,bachelor's degree,free/reduced,none,37.0,56.0,47,2026-01-10 05:00:00
+REC00223,female,group B,some high school,free/reduced,completed,59.0,63.0,64,2026-01-10 06:00:00
+REC00224,male,group C,associate's degree,standard,none,69.0,77.0,69,2026-01-10 07:00:00
+REC00225,male,group D,some high school,free/reduced,completed,55.0,59.0,59,2026-01-10 08:00:00
+REC00226,male,group A,some college,standard,none,69.0,67.0,69,2026-01-10 09:00:00
+REC00227,male,group C,high school,standard,none,90.0,75.0,69,2026-01-10 10:00:00
+REC00228,female,group D,master's degree,standard,none,53.0,61.0,68,2026-01-10 11:00:00
+REC00229,female,group A,some high school,standard,completed,92.0,100.0,97,2026-01-10 12:00:00
+REC00230,female,group B,high school,free/reduced,completed,46.0,54.0,58,2026-01-10 13:00:00
+REC00231,female,group C,some college,free/reduced,none,77.0,90.0,91,2026-01-10 14:00:00
+REC00232,male,group B,some college,free/reduced,none,75.0,68.0,65,2026-01-10 15:00:00
+REC00233,female,group C,associate's degree,free/reduced,none,54.0,58.0,61,2026-01-10 16:00:00
+REC00234,female,group D,some college,free/reduced,completed,52.0,59.0,65,2026-01-10 17:00:00
+REC00235,female,group C,some college,standard,none,83.0,83.0,90,2026-01-10 18:00:00
+REC00236,male,group E,associate's degree,free/reduced,completed,91.0,73.0,80,2026-01-10 19:00:00
+REC00237,female,group C,high school,standard,none,65.0,69.0,67,2026-01-10 20:00:00
+REC00238,male,group C,high school,standard,none,61.0,56.0,55,2026-01-10 21:00:00
+REC00239,female,group B,associate's degree,free/reduced,none,53.0,71.0,67,2026-01-10 22:00:00
+REC00240,male,group D,associate's degree,standard,none,61.0,48.0,46,2026-01-10 23:00:00
+REC00241,female,group D,some high school,standard,none,76.0,72.0,71,2026-01-11 00:00:00
+REC00242,female,group D,some college,standard,none,69.0,77.0,77,2026-01-11 01:00:00
+REC00243,female,group B,some college,standard,none,79.0,86.0,92,2026-01-11 02:00:00
+REC00244,female,group D,some college,standard,completed,69.0,79.0,81,2026-01-11 03:00:00
+REC00245,male,group D,some college,free/reduced,none,49.0,57.0,46,2026-01-11 04:00:00
+REC00246,male,group D,high school,free/reduced,none,42.0,39.0,34,2026-01-11 05:00:00
+REC00247,male,group E,bachelor's degree,free/reduced,completed,70.0,68.0,72,2026-01-11 06:00:00
+REC00248,male,group E,high school,standard,none,84.0,73.0,69,2026-01-11 07:00:00
+REC00249,female,group E,some high school,free/reduced,none,72.0,79.0,77,2026-01-11 08:00:00
+REC00250,female,group C,associate's degree,standard,none,58.0,73.0,68,2026-01-11 09:00:00
+REC00251,female,group D,some high school,standard,completed,97.0,100.0,100,2026-01-11 10:00:00
+REC00252,female,group C,bachelor's degree,standard,none,81.0,88.0,90,2026-01-11 11:00:00
+REC00253,male,group B,some high school,free/reduced,none,48.0,52.0,45,2026-01-11 12:00:00
+REC00254,female,group B,some high school,standard,none,41.0,55.0,51,2026-01-11 13:00:00
+REC00255,male,group C,some college,free/reduced,none,74.0,77.0,73,2026-01-11 14:00:00
+REC00256,male,group D,some college,standard,none,88.0,73.0,78,2026-01-11 15:00:00
+REC00257,female,group C,some high school,standard,completed,70.0,82.0,76,2026-01-11 16:00:00
+REC00258,male,group B,high school,standard,completed,60.0,44.0,47,2026-01-11 17:00:00
+REC00259,female,group C,master's degree,standard,completed,81.0,91.0,87,2026-01-11 18:00:00
+REC00260,female,group C,bachelor's degree,free/reduced,none,44.0,63.0,62,2026-01-11 19:00:00
+REC00261,male,group E,some high school,standard,completed,89.0,84.0,77,2026-01-11 20:00:00
+REC00262,male,group A,high school,standard,completed,72.0,73.0,74,2026-01-11 21:00:00
+REC00263,male,group D,associate's degree,free/reduced,none,90.0,87.0,75,2026-01-11 22:00:00
+REC00264,male,group E,some high school,standard,completed,74.0,64.0,60,2026-01-11 23:00:00
+REC00265,female,group D,some college,free/reduced,completed,67.0,86.0,83,2026-01-12 00:00:00
+REC00266,female,group E,some high school,standard,none,77.0,79.0,80,2026-01-12 01:00:00
+REC00267,male,group C,high school,standard,completed,86.0,81.0,80,2026-01-12 02:00:00
+REC00268,male,group B,some college,standard,none,62.0,61.0,57,2026-01-12 03:00:00
+REC00269,male,group C,bachelor's degree,standard,completed,94.0,90.0,91,2026-01-12 04:00:00
+REC00270,male,group C,some college,free/reduced,none,58.0,57.0,54,2026-01-12 05:00:00
+REC00271,male,group D,high school,free/reduced,completed,78.0,77.0,80,2026-01-12 06:00:00
+REC00272,male,group D,some college,standard,none,44.0,54.0,53,2026-01-12 07:00:00
+REC00273,male,group A,bachelor's degree,standard,none,77.0,67.0,68,2026-01-12 08:00:00
+REC00274,female,group D,high school,standard,none,45.0,63.0,59,2026-01-12 09:00:00
+REC00275,male,group D,some college,standard,none,68.0,59.0,62,2026-01-12 10:00:00
+REC00276,male,group C,some college,free/reduced,none,68.0,68.0,61,2026-01-12 11:00:00
+REC00277,male,group A,high school,free/reduced,completed,72.0,67.0,65,2026-01-12 12:00:00
+REC00278,female,group B,high school,free/reduced,completed,76.0,85.0,82,2026-01-12 13:00:00
+REC00279,female,group D,some high school,standard,none,59.0,58.0,59,2026-01-12 14:00:00
+REC00280,male,group A,some college,free/reduced,completed,50.0,47.0,54,2026-01-12 15:00:00
+REC00281,male,group C,bachelor's degree,standard,none,83.0,78.0,73,2026-01-12 16:00:00
+REC00282,male,group D,some college,free/reduced,none,61.0,47.0,56,2026-01-12 17:00:00
+REC00283,male,group D,associate's degree,free/reduced,none,52.0,57.0,50,2026-01-12 18:00:00
+REC00284,female,group A,associate's degree,free/reduced,none,65.0,85.0,76,2026-01-12 19:00:00
+REC00285,female,group D,high school,standard,none,78.0,81.0,80,2026-01-12 20:00:00
+REC00286,female,group E,high school,free/reduced,none,57.0,58.0,57,2026-01-12 21:00:00
+REC00287,female,group E,some college,free/reduced,completed,75.0,88.0,85,2026-01-12 22:00:00
+REC00288,male,group A,bachelor's degree,standard,none,91.0,96.0,92,2026-01-12 23:00:00
+REC00289,female,group C,associate's degree,standard,none,81.0,77.0,79,2026-01-13 00:00:00
+REC00290,female,group D,some high school,standard,none,59.0,67.0,61,2026-01-13 01:00:00
+REC00291,female,group E,high school,free/reduced,none,41.0,45.0,40,2026-01-13 02:00:00
+REC00292,female,group C,bachelor's degree,standard,none,63.0,75.0,81,2026-01-13 03:00:00
+REC00293,male,group C,high school,standard,completed,58.0,52.0,54,2026-01-13 04:00:00
+REC00294,male,group C,associate's degree,standard,none,47.0,37.0,35,2026-01-13 05:00:00
+REC00295,male,group E,some high school,free/reduced,completed,78.0,83.0,80,2026-01-13 06:00:00
+REC00296,male,group D,some college,standard,none,71.0,49.0,52,2026-01-13 07:00:00
+REC00297,male,group D,associate's degree,standard,none,80.0,75.0,69,2026-01-13 08:00:00
+REC00298,male,group C,high school,standard,none,70.0,56.0,51,2026-01-13 09:00:00
+REC00299,female,group B,some high school,standard,none,37.0,46.0,46,2026-01-13 10:00:00
+REC00300,female,group B,some college,free/reduced,completed,65.0,75.0,70,2026-01-13 11:00:00
+REC00301,female,group D,some high school,free/reduced,none,27.0,34.0,32,2026-01-13 12:00:00
+REC00302,female,group C,associate's degree,free/reduced,completed,56.0,68.0,70,2026-01-13 13:00:00
+REC00303,female,group B,high school,free/reduced,none,38.0,60.0,50,2026-01-13 14:00:00
+REC00304,male,group B,high school,free/reduced,none,36.0,29.0,27,2026-01-13 15:00:00
+REC00305,female,group C,associate's degree,standard,none,81.0,77.0,79,2026-01-13 16:00:00
+REC00306,female,group D,some high school,standard,none,76.0,72.0,71,2026-01-13 17:00:00
+REC00307,female,group C,associate's degree,standard,completed,67.0,84.0,81,2026-01-13 18:00:00
+REC00308,male,group E,associate's degree,standard,none,53.0,45.0,40,2026-01-13 19:00:00
+REC00309,male,group C,high school,standard,none,71.0,66.0,65,2026-01-13 20:00:00
+REC00310,female,group B,associate's degree,free/reduced,none,52.0,76.0,70,2026-01-13 21:00:00
+REC00311,female,group C,some high school,free/reduced,completed,50.0,60.0,60,2026-01-13 22:00:00
+REC00312,female,group C,some college,standard,none,69.0,78.0,76,2026-01-13 23:00:00
+REC00313,female,group D,some high school,standard,none,51.0,63.0,61,2026-01-14 00:00:00
+REC00314,male,group D,high school,standard,none,45.0,48.0,46,2026-01-14 01:00:00
+REC00315,male,group E,some college,standard,none,59.0,51.0,43,2026-01-14 02:00:00
+REC00316,male,group D,associate's degree,standard,none,90.0,87.0,85,2026-01-14 03:00:00
+REC00317,female,group B,associate's degree,free/reduced,completed,68.0,77.0,80,2026-01-14 04:00:00
+REC00318,female,group E,associate's degree,standard,completed,65.0,75.0,77,2026-01-14 05:00:00
+REC00319,male,group D,some college,standard,completed,85.0,81.0,85,2026-01-14 06:00:00
+REC00320,female,group D,some high school,standard,none,68.0,71.0,75,2026-01-14 07:00:00
+REC00321,female,group C,high school,free/reduced,completed,67.0,79.0,84,2026-01-14 08:00:00
+REC00322,male,group E,associate's degree,standard,completed,66.0,63.0,64,2026-01-14 09:00:00
+REC00323,female,group A,associate's degree,standard,none,82.0,93.0,93,2026-01-14 10:00:00
+REC00324,male,group E,bachelor's degree,standard,completed,100.0,100.0,100,2026-01-14 11:00:00
+REC00325,female,group C,some college,standard,completed,64.0,82.0,77,2026-01-14 12:00:00
+REC00326,male,group D,some college,standard,none,76.0,64.0,66,2026-01-14 13:00:00
+REC00327,male,group D,bachelor's degree,free/reduced,none,63.0,66.0,67,2026-01-14 14:00:00
+REC00328,female,group D,some high school,free/reduced,none,50.0,64.0,59,2026-01-14 15:00:00
+REC00329,female,group C,some college,free/reduced,none,59.0,62.0,64,2026-01-14 16:00:00
+REC00330,male,group E,associate's degree,standard,none,53.0,45.0,40,2026-01-14 17:00:00
+REC00331,female,group A,some high school,standard,completed,92.0,100.0,97,2026-01-14 18:00:00
+REC00332,male,group E,some college,standard,none,84.0,77.0,71,2026-01-14 19:00:00
+REC00333,female,group D,high school,free/reduced,none,49.0,57.0,52,2026-01-14 20:00:00
+REC00334,male,group B,some high school,standard,none,68.0,54.0,53,2026-01-14 21:00:00
+REC00335,male,group C,bachelor's degree,free/reduced,none,53.0,58.0,55,2026-01-14 22:00:00
+REC00336,male,group C,high school,standard,none,90.0,75.0,69,2026-01-14 23:00:00
+REC00337,female,group C,some high school,free/reduced,completed,65.0,76.0,75,2026-01-15 00:00:00
+REC00338,male,group C,associate's degree,standard,none,83.0,72.0,78,2026-01-15 01:00:00
+REC00339,male,group C,associate's degree,standard,none,69.0,77.0,69,2026-01-15 02:00:00
+REC00340,female,group E,some high school,free/reduced,none,74.0,74.0,72,2026-01-15 03:00:00
+REC00341,male,group D,some high school,standard,none,84.0,84.0,80,2026-01-15 04:00:00
+REC00342,male,group C,associate's degree,standard,none,76.0,70.0,68,2026-01-15 05:00:00
+REC00343,male,group B,bachelor's degree,free/reduced,none,62.0,63.0,56,2026-01-15 06:00:00
+REC00344,female,group C,some high school,standard,completed,76.0,87.0,85,2026-01-15 07:00:00
+REC00345,male,group D,some college,standard,none,88.0,77.0,77,2026-01-15 08:00:00
+REC00346,female,group E,some college,standard,none,62.0,73.0,70,2026-01-15 09:00:00
+REC00347,female,group B,some high school,standard,completed,65.0,82.0,78,2026-01-15 10:00:00
+REC00348,male,group A,associate's degree,standard,none,67.0,57.0,53,2026-01-15 11:00:00
+REC00349,male,group C,master's degree,free/reduced,completed,62.0,68.0,75,2026-01-15 12:00:00
+REC00350,female,group E,master's degree,standard,none,81.0,92.0,91,2026-01-15 13:00:00
+REC00351,female,group E,associate's degree,standard,completed,79.0,88.0,94,2026-01-15 14:00:00
+REC00352,female,group E,associate's degree,free/reduced,none,50.0,56.0,54,2026-01-15 15:00:00
+REC00353,male,group C,high school,free/reduced,completed,40.0,46.0,50,2026-01-15 16:00:00
+REC00354,male,group C,some college,free/reduced,completed,50.0,48.0,53,2026-01-15 17:00:00
+REC00355,female,group B,bachelor's degree,standard,none,75.0,84.0,80,2026-01-15 18:00:00
+REC00356,female,group D,associate's degree,free/reduced,none,55.0,76.0,76,2026-01-15 19:00:00
+REC00357,male,group A,bachelor's degree,standard,none,77.0,67.0,68,2026-01-15 20:00:00
+REC00358,female,group E,associate's degree,standard,none,85.0,92.0,85,2026-01-15 21:00:00
+REC00359,female,group C,bachelor's degree,standard,none,65.0,72.0,74,2026-01-15 22:00:00
+REC00360,female,group C,bachelor's degree,free/reduced,none,50.0,60.0,59,2026-01-15 23:00:00
+REC00361,male,group E,master's degree,standard,none,90.0,85.0,84,2026-01-16 00:00:00
+REC00362,female,group E,some college,standard,completed,86.0,85.0,91,2026-01-16 01:00:00
+REC00363,male,group D,some high school,standard,none,86.0,80.0,75,2026-01-16 02:00:00
+REC00364,male,group D,some high school,standard,completed,88.0,74.0,75,2026-01-16 03:00:00
+REC00365,male,group C,high school,standard,none,84.0,77.0,74,2026-01-16 04:00:00
+REC00366,female,group D,some high school,standard,completed,66.0,78.0,78,2026-01-16 05:00:00
+REC00367,male,group C,some college,standard,none,91.0,74.0,76,2026-01-16 06:00:00
+REC00368,male,group C,high school,standard,none,71.0,66.0,65,2026-01-16 07:00:00
+REC00369,male,group D,some college,standard,none,44.0,54.0,53,2026-01-16 08:00:00
+REC00370,female,group B,some high school,free/reduced,completed,52.0,67.0,72,2026-01-16 09:00:00
+REC00371,female,group B,some college,free/reduced,none,61.0,68.0,66,2026-01-16 10:00:00
+REC00372,male,group C,some high school,standard,none,73.0,66.0,63,2026-01-16 11:00:00
+REC00373,female,group D,master's degree,standard,completed,70.0,71.0,74,2026-01-16 12:00:00
+REC00374,female,group D,some college,standard,completed,82.0,97.0,96,2026-01-16 13:00:00
+REC00375,female,group E,associate's degree,standard,completed,93.0,100.0,95,2026-01-16 14:00:00
+REC00376,female,group B,some college,standard,none,79.0,86.0,92,2026-01-16 15:00:00
+REC00377,male,group C,associate's degree,standard,none,92.0,79.0,84,2026-01-16 16:00:00
+REC00378,male,group D,high school,standard,none,69.0,75.0,71,2026-01-16 17:00:00
+REC00379,male,group A,bachelor's degree,standard,none,66.0,64.0,62,2026-01-16 18:00:00
+REC00380,female,group C,some high school,free/reduced,none,44.0,50.0,51,2026-01-16 19:00:00
+REC00381,female,group B,associate's degree,standard,none,71.0,83.0,78,2026-01-16 20:00:00
+REC00382,male,group A,associate's degree,standard,none,67.0,57.0,53,2026-01-16 21:00:00
+REC00383,female,group D,some college,free/reduced,none,49.0,58.0,60,2026-01-16 22:00:00
+REC00384,male,group D,high school,free/reduced,completed,73.0,68.0,66,2026-01-16 23:00:00
+REC00385,female,group B,some college,standard,none,63.0,65.0,61,2026-01-17 00:00:00
+REC00386,female,group C,some college,standard,completed,88.0,93.0,93,2026-01-17 01:00:00
+REC00387,female,group C,some college,standard,none,60.0,72.0,74,2026-01-17 02:00:00
+REC00388,female,group C,bachelor's degree,free/reduced,completed,74.0,86.0,89,2026-01-17 03:00:00
+REC00389,female,group E,associate's degree,standard,none,85.0,92.0,85,2026-01-17 04:00:00
+REC00390,male,group D,bachelor's degree,standard,none,54.0,49.0,47,2026-01-17 05:00:00
+REC00391,male,group D,high school,standard,none,69.0,75.0,71,2026-01-17 06:00:00
+REC00392,female,group D,some high school,standard,completed,97.0,100.0,100,2026-01-17 07:00:00
+REC00393,male,group C,bachelor's degree,free/reduced,none,61.0,66.0,61,2026-01-17 08:00:00
+REC00394,female,group D,some high school,standard,none,65.0,82.0,81,2026-01-17 09:00:00
+REC00395,male,group E,associate's degree,free/reduced,completed,91.0,73.0,80,2026-01-17 10:00:00
+REC00396,female,group C,bachelor's degree,free/reduced,none,43.0,62.0,61,2026-01-17 11:00:00
+REC00397,female,group E,associate's degree,free/reduced,none,50.0,56.0,54,2026-01-17 12:00:00
+REC00398,male,group C,some high school,free/reduced,completed,59.0,69.0,65,2026-01-17 13:00:00
+REC00399,male,group D,high school,standard,none,53.0,52.0,42,2026-01-17 14:00:00
+REC00400,female,group B,associate's degree,standard,none,73.0,76.0,80,2026-01-17 15:00:00
+REC00401,female,group D,some college,standard,completed,68.0,78.0,77,2026-01-17 16:00:00
+REC00402,female,group C,some college,free/reduced,none,35.0,44.0,43,2026-01-17 17:00:00
+REC00403,female,group C,high school,free/reduced,completed,67.0,79.0,84,2026-01-17 18:00:00
+REC00404,male,group C,some high school,standard,completed,78.0,72.0,69,2026-01-17 19:00:00
+REC00405,male,group E,some college,standard,none,76.0,71.0,72,2026-01-17 20:00:00
+REC00406,female,group D,master's degree,standard,none,74.0,79.0,82,2026-01-17 21:00:00
+REC00407,female,group A,some high school,free/reduced,none,47.0,59.0,50,2026-01-17 22:00:00
+REC00408,male,group A,high school,standard,none,57.0,43.0,47,2026-01-17 23:00:00
+REC00409,male,group C,associate's degree,standard,completed,98.0,87.0,90,2026-01-18 00:00:00
+REC00410,male,group A,some college,standard,completed,78.0,72.0,70,2026-01-18 01:00:00
+REC00411,female,group C,bachelor's degree,free/reduced,completed,43.0,51.0,54,2026-01-18 02:00:00
+REC00412,female,group C,some college,standard,completed,88.0,95.0,94,2026-01-18 03:00:00
+REC00413,male,group B,bachelor's degree,free/reduced,none,73.0,56.0,57,2026-01-18 04:00:00
+REC00414,male,group C,some high school,free/reduced,completed,53.0,37.0,40,2026-01-18 05:00:00
+REC00415,female,group B,some high school,free/reduced,none,18.0,32.0,28,2026-01-18 06:00:00
+REC00416,female,group C,some high school,standard,completed,70.0,82.0,76,2026-01-18 07:00:00
+REC00417,female,group B,bachelor's degree,standard,none,75.0,84.0,80,2026-01-18 08:00:00
+REC00418,male,group B,associate's degree,standard,completed,91.0,89.0,92,2026-01-18 09:00:00
+REC00419,male,group A,some high school,standard,completed,46.0,41.0,43,2026-01-18 10:00:00
+REC00420,male,group A,high school,standard,none,68.0,70.0,66,2026-01-18 11:00:00
+REC00421,female,group D,high school,free/reduced,completed,65.0,61.0,71,2026-01-18 12:00:00
+REC00422,female,group C,some high school,standard,none,49.0,63.0,56,2026-01-18 13:00:00
+REC00423,female,group C,high school,standard,completed,58.0,75.0,77,2026-01-18 14:00:00
+REC00424,female,group E,some high school,standard,none,77.0,79.0,80,2026-01-18 15:00:00
+REC00425,male,group C,associate's degree,standard,none,74.0,73.0,67,2026-01-18 16:00:00
+REC00426,female,group B,bachelor's degree,free/reduced,none,78.0,79.0,76,2026-01-18 17:00:00
+REC00427,male,group C,associate's degree,standard,none,97.0,93.0,91,2026-01-18 18:00:00
+REC00428,female,group C,some college,standard,none,73.0,76.0,78,2026-01-18 19:00:00
+REC00429,male,group A,master's degree,free/reduced,none,73.0,74.0,72,2026-01-18 20:00:00
+REC00430,female,group B,associate's degree,free/reduced,completed,76.0,94.0,87,2026-01-18 21:00:00
+REC00431,male,group D,high school,free/reduced,none,42.0,39.0,34,2026-01-18 22:00:00
+REC00432,male,group D,associate's degree,standard,none,81.0,71.0,73,2026-01-18 23:00:00
+REC00433,male,group C,high school,standard,none,62.0,67.0,58,2026-01-19 00:00:00
+REC00434,male,group C,some high school,free/reduced,completed,53.0,37.0,40,2026-01-19 01:00:00
+REC00435,female,group A,some high school,free/reduced,none,47.0,59.0,50,2026-01-19 02:00:00
+REC00436,male,group D,high school,free/reduced,none,63.0,57.0,56,2026-01-19 03:00:00
+REC00437,female,group D,master's degree,free/reduced,completed,61.0,71.0,78,2026-01-19 04:00:00
+REC00438,female,group D,high school,free/reduced,completed,65.0,61.0,71,2026-01-19 05:00:00
+REC00439,female,group B,associate's degree,standard,none,47.0,49.0,50,2026-01-19 06:00:00
+REC00440,female,group C,associate's degree,standard,none,85.0,89.0,95,2026-01-19 07:00:00
+REC00441,female,group D,some college,free/reduced,none,49.0,65.0,61,2026-01-19 08:00:00
+REC00442,male,group A,some college,free/reduced,completed,81.0,78.0,81,2026-01-19 09:00:00
+REC00443,male,group E,some college,free/reduced,completed,87.0,74.0,70,2026-01-19 10:00:00
+REC00444,male,group B,some high school,standard,completed,64.0,53.0,57,2026-01-19 11:00:00
+REC00445,male,group C,master's degree,standard,none,79.0,78.0,77,2026-01-19 12:00:00
+REC00446,female,group D,some college,free/reduced,none,55.0,71.0,69,2026-01-19 13:00:00
+REC00447,female,group C,associate's degree,free/reduced,completed,68.0,67.0,69,2026-01-19 14:00:00
+REC00448,male,group E,associate's degree,standard,none,72.0,57.0,62,2026-01-19 15:00:00
+REC00449,female,group C,associate's degree,standard,none,91.0,86.0,84,2026-01-19 16:00:00
+REC00450,male,group E,associate's degree,standard,completed,97.0,82.0,88,2026-01-19 17:00:00
+REC00451,female,group A,some college,standard,none,56.0,58.0,64,2026-01-19 18:00:00
+REC00452,male,group D,high school,free/reduced,none,74.0,70.0,69,2026-01-19 19:00:00
+REC00453,male,group E,some college,standard,none,76.0,71.0,72,2026-01-19 20:00:00
+REC00454,male,group D,bachelor's degree,free/reduced,completed,74.0,71.0,80,2026-01-19 21:00:00
+REC00455,male,group B,high school,free/reduced,none,30.0,24.0,15,2026-01-19 22:00:00
+REC00456,female,group C,some college,free/reduced,none,32.0,39.0,33,2026-01-19 23:00:00
+REC00457,female,group D,bachelor's degree,standard,completed,68.0,75.0,81,2026-01-20 00:00:00
+REC00458,female,group C,high school,standard,none,75.0,88.0,85,2026-01-20 01:00:00
+REC00459,female,group D,high school,free/reduced,none,39.0,52.0,46,2026-01-20 02:00:00
+REC00460,female,group C,some college,standard,none,58.0,67.0,72,2026-01-20 03:00:00
+REC00461,male,group C,high school,standard,none,50.0,48.0,42,2026-01-20 04:00:00
+REC00462,female,group D,some high school,standard,none,76.0,72.0,71,2026-01-20 05:00:00
+REC00463,female,group C,bachelor's degree,free/reduced,none,50.0,60.0,59,2026-01-20 06:00:00
+REC00464,male,group E,high school,free/reduced,completed,57.0,56.0,54,2026-01-20 07:00:00
+REC00465,female,group B,some college,standard,completed,88.0,95.0,92,2026-01-20 08:00:00
+REC00466,male,group A,some high school,standard,completed,66.0,68.0,64,2026-01-20 09:00:00
+REC00467,female,group C,bachelor's degree,standard,completed,96.0,100.0,100,2026-01-20 10:00:00
+REC00468,male,group B,high school,free/reduced,none,30.0,24.0,15,2026-01-20 11:00:00
+REC00469,female,group C,some college,free/reduced,none,46.0,64.0,66,2026-01-20 12:00:00
+REC00470,male,group C,bachelor's degree,free/reduced,completed,70.0,75.0,74,2026-01-20 13:00:00
+REC00471,male,group D,associate's degree,standard,none,81.0,71.0,73,2026-01-20 14:00:00
+REC00472,female,group C,some college,standard,none,73.0,76.0,78,2026-01-20 15:00:00
+REC00473,male,group C,high school,standard,none,61.0,56.0,55,2026-01-20 16:00:00
+REC00474,male,group A,high school,free/reduced,completed,72.0,67.0,65,2026-01-20 17:00:00
+REC00475,male,group D,some high school,standard,none,84.0,84.0,80,2026-01-20 18:00:00
+REC00476,male,group C,bachelor's degree,standard,completed,91.0,81.0,79,2026-01-20 19:00:00
+REC00477,male,group C,master's degree,standard,completed,91.0,85.0,85,2026-01-20 20:00:00
+REC00478,female,group B,some high school,free/reduced,none,18.0,32.0,28,2026-01-20 21:00:00
+REC00479,female,group C,high school,standard,none,65.0,69.0,67,2026-01-20 22:00:00
+REC00480,female,group B,some high school,standard,none,70.0,64.0,72,2026-01-20 23:00:00
+REC00481,female,group B,some high school,standard,none,67.0,89.0,82,2026-01-21 00:00:00
+REC00482,male,group B,some high school,standard,none,68.0,54.0,53,2026-01-21 01:00:00
+REC00483,male,group A,some high school,standard,completed,47.0,49.0,49,2026-01-21 02:00:00
+REC00484,male,group D,high school,standard,none,70.0,70.0,70,2026-01-21 03:00:00
+REC00485,female,group C,some college,free/reduced,none,77.0,90.0,91,2026-01-21 04:00:00
+REC00486,female,group B,bachelor's degree,standard,none,67.0,86.0,83,2026-01-21 05:00:00
+REC00487,female,group C,bachelor's degree,standard,none,83.0,93.0,95,2026-01-21 06:00:00
+REC00488,female,group C,associate's degree,standard,completed,68.0,67.0,73,2026-01-21 07:00:00
+REC00489,female,group B,high school,standard,none,74.0,72.0,72,2026-01-21 08:00:00
+REC00490,female,group C,associate's degree,standard,none,85.0,84.0,82,2026-01-21 09:00:00
+REC00491,male,group C,bachelor's degree,free/reduced,completed,70.0,75.0,74,2026-01-21 10:00:00
+REC00492,male,group B,associate's degree,standard,none,61.0,42.0,41,2026-01-21 11:00:00
+REC00493,female,group C,some high school,standard,completed,77.0,90.0,85,2026-01-21 12:00:00
+REC00494,male,group D,high school,free/reduced,none,60.0,57.0,51,2026-01-21 13:00:00
+REC00495,male,group E,some high school,standard,completed,77.0,76.0,77,2026-01-21 14:00:00
+REC00496,male,group D,associate's degree,standard,none,71.0,66.0,60,2026-01-21 15:00:00
+REC00497,female,group D,some high school,standard,none,51.0,63.0,61,2026-01-21 16:00:00
+REC00498,female,group D,bachelor's degree,standard,none,59.0,70.0,73,2026-01-21 17:00:00
+REC00499,male,group E,associate's degree,free/reduced,none,64.0,56.0,52,2026-01-21 18:00:00
+REC00500,female,group C,some college,free/reduced,none,62.0,67.0,62,2026-01-21 19:00:00
+REC00501,female,group D,some college,standard,none,51.0,58.0,54,2026-01-21 20:00:00
+REC00502,female,group A,high school,standard,completed,68.0,80.0,76,2026-01-21 21:00:00
+REC00503,female,group E,associate's degree,standard,none,100.0,100.0,100,2026-01-21 22:00:00
+REC00504,male,group B,associate's degree,standard,none,61.0,42.0,41,2026-01-21 23:00:00
+REC00505,male,group B,some college,standard,completed,88.0,85.0,76,2026-01-22 00:00:00
+REC00506,male,group C,some college,free/reduced,none,65.0,58.0,49,2026-01-22 01:00:00
+REC00507,female,group C,some high school,standard,none,47.0,54.0,53,2026-01-22 02:00:00
+REC00508,female,group B,high school,standard,completed,58.0,70.0,68,2026-01-22 03:00:00
+REC00509,female,group D,associate's degree,standard,completed,88.0,92.0,95,2026-01-22 04:00:00
+REC00510,male,group D,bachelor's degree,free/reduced,none,63.0,66.0,67,2026-01-22 05:00:00
+REC00511,male,group A,high school,standard,none,63.0,63.0,62,2026-01-22 06:00:00
+REC00512,male,group D,high school,standard,none,69.0,75.0,71,2026-01-22 07:00:00
+REC00513,female,group D,high school,free/reduced,none,39.0,52.0,46,2026-01-22 08:00:00
+REC00514,female,group A,bachelor's degree,standard,none,45.0,59.0,64,2026-01-22 09:00:00
+REC00515,male,group C,high school,standard,none,75.0,81.0,71,2026-01-22 10:00:00
+REC00516,female,group C,some college,standard,none,58.0,67.0,72,2026-01-22 11:00:00
+REC00517,female,group E,bachelor's degree,standard,completed,71.0,70.0,70,2026-01-22 12:00:00
+REC00518,male,group D,some high school,free/reduced,none,45.0,37.0,37,2026-01-22 13:00:00
+REC00519,female,group D,bachelor's degree,standard,completed,71.0,76.0,83,2026-01-22 14:00:00
+REC00520,female,group C,bachelor's degree,standard,completed,92.0,100.0,99,2026-01-22 15:00:00
+REC00521,female,group C,some college,free/reduced,completed,42.0,66.0,69,2026-01-22 16:00:00
+REC00522,male,group B,some high school,standard,none,88.0,84.0,75,2026-01-22 17:00:00
+REC00523,female,group B,some high school,standard,none,62.0,64.0,66,2026-01-22 18:00:00
+REC00524,female,group C,some high school,free/reduced,none,48.0,58.0,52,2026-01-22 19:00:00
+REC00525,male,group B,bachelor's degree,standard,none,63.0,71.0,69,2026-01-22 20:00:00
+REC00526,female,group B,associate's degree,standard,none,73.0,76.0,80,2026-01-22 21:00:00
+REC00527,female,group B,associate's degree,free/reduced,none,54.0,65.0,65,2026-01-22 22:00:00
+REC00528,male,group A,high school,standard,none,57.0,43.0,47,2026-01-22 23:00:00
+REC00529,female,group E,some college,standard,none,68.0,70.0,66,2026-01-23 00:00:00
+REC00530,male,group D,high school,free/reduced,none,69.0,70.0,67,2026-01-23 01:00:00
+REC00531,female,group D,high school,standard,none,69.0,77.0,73,2026-01-23 02:00:00
+REC00532,female,group C,bachelor's degree,standard,completed,96.0,100.0,100,2026-01-23 03:00:00
+REC00533,female,group C,some college,standard,completed,70.0,89.0,88,2026-01-23 04:00:00
+REC00534,female,group B,some high school,standard,none,37.0,46.0,46,2026-01-23 05:00:00
+REC00535,female,group B,high school,standard,none,81.0,91.0,89,2026-01-23 06:00:00
+REC00536,male,group D,bachelor's degree,standard,none,54.0,49.0,47,2026-01-23 07:00:00
+REC00537,male,group C,bachelor's degree,free/reduced,none,37.0,56.0,47,2026-01-23 08:00:00
+REC00538,male,group C,high school,standard,none,84.0,77.0,74,2026-01-23 09:00:00
+REC00539,male,group C,high school,standard,completed,75.0,69.0,68,2026-01-23 10:00:00
+REC00540,female,group B,some college,free/reduced,completed,65.0,75.0,70,2026-01-23 11:00:00
+REC00541,female,group D,associate's degree,free/reduced,completed,42.0,61.0,58,2026-01-23 12:00:00
+REC00542,female,group C,high school,free/reduced,none,33.0,41.0,43,2026-01-23 13:00:00
+REC00543,female,group C,master's degree,standard,completed,69.0,84.0,85,2026-01-23 14:00:00
+REC00544,female,group C,bachelor's degree,free/reduced,completed,43.0,51.0,54,2026-01-23 15:00:00
+REC00545,female,group A,some college,free/reduced,none,61.0,60.0,57,2026-01-23 16:00:00
+REC00546,male,group D,high school,standard,none,88.0,78.0,75,2026-01-23 17:00:00
+REC00547,male,group C,some high school,free/reduced,none,68.0,63.0,54,2026-01-23 18:00:00
+REC00548,male,group A,some high school,standard,none,71.0,62.0,50,2026-01-23 19:00:00
+REC00549,female,group C,some high school,standard,completed,76.0,87.0,85,2026-01-23 20:00:00
+REC00550,female,group D,high school,standard,none,67.0,72.0,74,2026-01-23 21:00:00
+REC00551,female,group B,some college,standard,none,82.0,85.0,87,2026-01-23 22:00:00
+REC00552,male,group C,associate's degree,standard,completed,57.0,54.0,56,2026-01-23 23:00:00
+REC00553,female,group D,some high school,free/reduced,completed,69.0,86.0,81,2026-01-24 00:00:00
+REC00554,male,group C,associate's degree,standard,none,83.0,72.0,78,2026-01-24 01:00:00
+REC00555,female,group C,some high school,standard,none,74.0,75.0,82,2026-01-24 02:00:00
+REC00556,female,group D,master's degree,free/reduced,none,40.0,59.0,54,2026-01-24 03:00:00
+REC00557,male,group C,associate's degree,standard,none,92.0,79.0,84,2026-01-24 04:00:00
+REC00558,male,group C,some college,free/reduced,none,80.0,64.0,66,2026-01-24 05:00:00
+REC00559,male,group D,high school,free/reduced,none,66.0,74.0,69,2026-01-24 06:00:00
+REC00560,female,group A,high school,standard,none,61.0,68.0,63,2026-01-24 07:00:00
+REC00561,male,group C,associate's degree,standard,completed,51.0,60.0,58,2026-01-24 08:00:00
+REC00562,male,group B,some college,free/reduced,completed,59.0,65.0,66,2026-01-24 09:00:00
+REC00563,female,group C,bachelor's degree,standard,none,81.0,88.0,90,2026-01-24 10:00:00
+REC00564,female,group C,some college,free/reduced,none,46.0,64.0,66,2026-01-24 11:00:00
+REC00565,male,group D,high school,free/reduced,none,44.0,51.0,48,2026-01-24 12:00:00
+REC00566,male,group D,bachelor's degree,free/reduced,none,63.0,66.0,67,2026-01-24 13:00:00
+REC00567,male,group A,some high school,free/reduced,none,68.0,72.0,64,2026-01-24 14:00:00
+REC00568,male,group C,high school,standard,none,68.0,60.0,53,2026-01-24 15:00:00
+REC00569,female,group B,some high school,free/reduced,none,72.0,81.0,79,2026-01-24 16:00:00
+REC00570,male,group A,bachelor's degree,standard,none,91.0,96.0,92,2026-01-24 17:00:00
+REC00571,male,group B,some high school,free/reduced,completed,49.0,50.0,52,2026-01-24 18:00:00
+REC00572,male,group C,bachelor's degree,standard,completed,71.0,74.0,68,2026-01-24 19:00:00
+REC00573,female,group D,bachelor's degree,free/reduced,none,73.0,79.0,84,2026-01-24 20:00:00
+REC00574,male,group C,high school,standard,completed,82.0,84.0,82,2026-01-24 21:00:00
+REC00575,male,group B,some college,free/reduced,none,40.0,43.0,39,2026-01-24 22:00:00
+REC00576,female,group D,some college,standard,completed,82.0,97.0,96,2026-01-24 23:00:00
+REC00577,male,group E,some high school,standard,completed,74.0,64.0,60,2026-01-25 00:00:00
+REC00578,male,group C,master's degree,free/reduced,none,54.0,59.0,50,2026-01-25 01:00:00
+REC00579,male,group D,some high school,standard,completed,88.0,74.0,75,2026-01-25 02:00:00
+REC00580,male,group D,bachelor's degree,standard,completed,68.0,74.0,74,2026-01-25 03:00:00
+REC00581,male,group C,associate's degree,free/reduced,completed,43.0,45.0,50,2026-01-25 04:00:00
+REC00582,female,group B,high school,standard,completed,77.0,82.0,89,2026-01-25 05:00:00
+REC00583,female,group D,master's degree,standard,none,87.0,100.0,100,2026-01-25 06:00:00
+REC00584,male,group E,associate's degree,free/reduced,completed,77.0,69.0,68,2026-01-25 07:00:00
+REC00585,female,group C,high school,standard,none,54.0,59.0,62,2026-01-25 08:00:00
+REC00586,male,group D,high school,free/reduced,none,74.0,70.0,69,2026-01-25 09:00:00
+REC00587,male,group E,some college,free/reduced,none,93.0,90.0,83,2026-01-25 10:00:00
+REC00588,female,group D,bachelor's degree,standard,none,65.0,67.0,62,2026-01-25 11:00:00
+REC00589,female,group A,high school,standard,completed,75.0,82.0,79,2026-01-25 12:00:00
+REC00590,male,group B,some college,free/reduced,completed,74.0,77.0,76,2026-01-25 13:00:00
+REC00591,male,group C,some high school,standard,completed,67.0,73.0,68,2026-01-25 14:00:00
+REC00592,female,group A,high school,free/reduced,completed,34.0,48.0,41,2026-01-25 15:00:00
+REC00593,male,group C,associate's degree,standard,none,84.0,80.0,80,2026-01-25 16:00:00
+REC00594,female,group C,associate's degree,standard,none,91.0,95.0,94,2026-01-25 17:00:00
+REC00595,female,group C,high school,free/reduced,completed,67.0,79.0,84,2026-01-25 18:00:00
+REC00596,female,group E,associate's degree,standard,none,87.0,94.0,95,2026-01-25 19:00:00
+REC00597,female,group D,master's degree,standard,none,53.0,61.0,68,2026-01-25 20:00:00
+REC00598,male,group E,associate's degree,standard,completed,94.0,85.0,82,2026-01-25 21:00:00
+REC00599,male,group D,associate's degree,standard,none,61.0,48.0,46,2026-01-25 22:00:00
+REC00600,female,group B,some high school,free/reduced,none,72.0,81.0,79,2026-01-25 23:00:00
+REC00601,female,group E,bachelor's degree,standard,none,37.0,45.0,38,2026-01-26 00:00:00
+REC00602,female,group A,some college,standard,completed,72.0,79.0,82,2026-01-26 01:00:00
+REC00603,male,group C,high school,free/reduced,none,61.0,60.0,55,2026-01-26 02:00:00
+REC00604,male,group D,bachelor's degree,free/reduced,completed,74.0,79.0,75,2026-01-26 03:00:00
+REC00605,female,group C,associate's degree,free/reduced,completed,56.0,68.0,70,2026-01-26 04:00:00
+REC00606,male,group C,associate's degree,standard,completed,51.0,60.0,58,2026-01-26 05:00:00
+REC00607,female,group C,some high school,free/reduced,none,43.0,53.0,53,2026-01-26 06:00:00
+REC00608,female,group B,master's degree,free/reduced,completed,77.0,97.0,94,2026-01-26 07:00:00
+REC00609,male,group A,some high school,standard,completed,66.0,68.0,64,2026-01-26 08:00:00
+REC00610,female,group C,bachelor's degree,standard,none,65.0,79.0,81,2026-01-26 09:00:00
+REC00611,female,group B,high school,standard,completed,77.0,82.0,89,2026-01-26 10:00:00
+REC00612,female,group E,some college,standard,none,71.0,70.0,76,2026-01-26 11:00:00
+REC00613,male,group C,bachelor's degree,standard,completed,91.0,81.0,79,2026-01-26 12:00:00
+REC00614,female,group E,some college,standard,none,67.0,76.0,75,2026-01-26 13:00:00
+REC00615,male,group E,some college,standard,completed,85.0,75.0,68,2026-01-26 14:00:00
+REC00616,female,group D,associate's degree,standard,none,76.0,74.0,73,2026-01-26 15:00:00
+REC00617,male,group C,high school,standard,none,68.0,60.0,53,2026-01-26 16:00:00
+REC00618,female,group C,bachelor's degree,standard,none,63.0,75.0,81,2026-01-26 17:00:00
+REC00619,male,group A,some high school,free/reduced,none,39.0,39.0,34,2026-01-26 18:00:00
+REC00620,male,group D,some college,standard,completed,71.0,61.0,69,2026-01-26 19:00:00
+REC00621,female,group A,some high school,free/reduced,none,47.0,59.0,50,2026-01-26 20:00:00
+REC00622,male,group D,associate's degree,standard,none,80.0,68.0,72,2026-01-26 21:00:00
+REC00623,female,group C,bachelor's degree,standard,completed,96.0,100.0,100,2026-01-26 22:00:00
+REC00624,male,group C,bachelor's degree,standard,completed,71.0,74.0,68,2026-01-26 23:00:00
+REC00625,male,group D,master's degree,free/reduced,completed,84.0,89.0,90,2026-01-27 00:00:00
+REC00626,female,group B,bachelor's degree,standard,none,67.0,86.0,83,2026-01-27 01:00:00
+REC00627,female,group B,some high school,free/reduced,none,24.0,38.0,27,2026-01-27 02:00:00
+REC00628,male,group C,bachelor's degree,free/reduced,none,61.0,66.0,61,2026-01-27 03:00:00
+REC00629,female,group B,some high school,standard,none,82.0,82.0,80,2026-01-27 04:00:00
+REC00630,male,group C,high school,standard,completed,69.0,58.0,53,2026-01-27 05:00:00
+REC00631,male,group C,associate's degree,standard,none,92.0,79.0,84,2026-01-27 06:00:00
+REC00632,male,group A,some college,free/reduced,none,28.0,23.0,19,2026-01-27 07:00:00
+REC00633,female,group A,some high school,free/reduced,none,47.0,59.0,50,2026-01-27 08:00:00
+REC00634,male,group A,bachelor's degree,standard,none,66.0,64.0,62,2026-01-27 09:00:00
+REC00635,female,group E,high school,standard,none,50.0,50.0,47,2026-01-27 10:00:00
+REC00636,female,group E,master's degree,standard,completed,94.0,99.0,100,2026-01-27 11:00:00
+REC00637,male,group D,associate's degree,standard,none,80.0,75.0,77,2026-01-27 12:00:00
+REC00638,male,group A,some high school,standard,completed,46.0,41.0,43,2026-01-27 13:00:00
+REC00639,male,group D,high school,free/reduced,none,66.0,74.0,69,2026-01-27 14:00:00
+REC00640,male,group B,some high school,free/reduced,completed,49.0,50.0,52,2026-01-27 15:00:00
+REC00641,female,group C,high school,free/reduced,none,66.0,76.0,68,2026-01-27 16:00:00
+REC00642,male,group E,bachelor's degree,standard,completed,100.0,100.0,100,2026-01-27 17:00:00
+REC00643,male,group C,some high school,standard,none,62.0,64.0,55,2026-01-27 18:00:00
+REC00644,male,group B,high school,standard,completed,73.0,71.0,68,2026-01-27 19:00:00
+REC00645,male,group B,high school,standard,none,52.0,48.0,49,2026-01-27 20:00:00
+REC00646,male,group C,associate's degree,standard,completed,82.0,75.0,77,2026-01-27 21:00:00
+REC00647,male,group C,bachelor's degree,free/reduced,none,53.0,58.0,55,2026-01-27 22:00:00
+REC00648,female,group C,bachelor's degree,free/reduced,completed,66.0,83.0,83,2026-01-27 23:00:00
+REC00649,female,group A,some college,standard,none,56.0,58.0,64,2026-01-28 00:00:00
+REC00650,female,group C,high school,standard,none,59.0,72.0,68,2026-01-28 01:00:00
+REC00651,male,group A,associate's degree,free/reduced,completed,79.0,82.0,82,2026-01-28 02:00:00
+REC00652,female,group D,some college,standard,completed,85.0,86.0,98,2026-01-28 03:00:00
+REC00653,male,group C,associate's degree,standard,none,69.0,77.0,69,2026-01-28 04:00:00
+REC00654,female,group C,some college,standard,none,73.0,76.0,78,2026-01-28 05:00:00
+REC00655,male,group D,some college,free/reduced,none,77.0,62.0,64,2026-01-28 06:00:00
+REC00656,male,group E,associate's degree,standard,completed,62.0,61.0,58,2026-01-28 07:00:00
+REC00657,female,group C,high school,standard,completed,58.0,75.0,77,2026-01-28 08:00:00
+REC00658,female,group B,bachelor's degree,standard,completed,66.0,74.0,81,2026-01-28 09:00:00
+REC00659,female,group A,associate's degree,free/reduced,none,41.0,51.0,48,2026-01-28 10:00:00
+REC00660,male,group B,bachelor's degree,free/reduced,none,88.0,75.0,76,2026-01-28 11:00:00
+REC00661,female,group B,high school,free/reduced,completed,46.0,54.0,58,2026-01-28 12:00:00
+REC00662,female,group E,some college,free/reduced,none,53.0,58.0,57,2026-01-28 13:00:00
+REC00663,male,group E,associate's degree,standard,completed,81.0,81.0,79,2026-01-28 14:00:00
+REC00664,male,group C,associate's degree,standard,none,69.0,77.0,69,2026-01-28 15:00:00
+REC00665,male,group A,some high school,standard,none,53.0,54.0,48,2026-01-28 16:00:00
+REC00666,female,group C,some high school,standard,none,49.0,63.0,56,2026-01-28 17:00:00
+REC00667,female,group E,associate's degree,standard,completed,95.0,89.0,92,2026-01-28 18:00:00
+REC00668,female,group C,associate's degree,standard,none,53.0,62.0,53,2026-01-28 19:00:00
+REC00669,female,group C,associate's degree,standard,completed,57.0,77.0,80,2026-01-28 20:00:00
+REC00670,male,group E,some college,free/reduced,completed,87.0,74.0,70,2026-01-28 21:00:00
+REC00671,female,group E,some high school,free/reduced,none,74.0,74.0,72,2026-01-28 22:00:00
+REC00672,female,group A,associate's degree,standard,none,82.0,93.0,93,2026-01-28 23:00:00
+REC00673,female,group B,high school,free/reduced,completed,67.0,80.0,81,2026-01-29 00:00:00
+REC00674,male,group C,associate's degree,free/reduced,completed,78.0,81.0,82,2026-01-29 01:00:00
+REC00675,male,group B,bachelor's degree,free/reduced,none,62.0,63.0,56,2026-01-29 02:00:00
+REC00676,male,group E,some college,standard,completed,81.0,74.0,71,2026-01-29 03:00:00
+REC00677,female,group D,some high school,standard,none,81.0,97.0,96,2026-01-29 04:00:00
+REC00678,male,group D,high school,free/reduced,none,42.0,39.0,34,2026-01-29 05:00:00
+REC00679,male,group C,master's degree,free/reduced,none,54.0,59.0,50,2026-01-29 06:00:00
+REC00680,male,group D,some college,free/reduced,none,70.0,63.0,58,2026-01-29 07:00:00
+REC00681,male,group C,high school,standard,none,50.0,48.0,42,2026-01-29 08:00:00
+REC00682,male,group E,high school,standard,none,70.0,55.0,56,2026-01-29 09:00:00
+REC00683,male,group C,high school,standard,none,75.0,81.0,71,2026-01-29 10:00:00
+REC00684,female,group D,high school,standard,none,45.0,63.0,59,2026-01-29 11:00:00
+REC00685,female,group C,some college,free/reduced,completed,67.0,75.0,70,2026-01-29 12:00:00
+REC00686,male,group C,some high school,standard,completed,67.0,73.0,68,2026-01-29 13:00:00
+REC00687,male,group B,associate's degree,standard,completed,65.0,65.0,63,2026-01-29 14:00:00
+REC00688,female,group E,high school,standard,none,74.0,76.0,73,2026-01-29 15:00:00
+REC00689,female,group C,some high school,standard,completed,67.0,74.0,77,2026-01-29 16:00:00
+REC00690,female,group B,high school,free/reduced,completed,76.0,85.0,82,2026-01-29 17:00:00
+REC00691,male,group C,high school,free/reduced,none,62.0,55.0,55,2026-01-29 18:00:00
+REC00692,female,group E,associate's degree,free/reduced,completed,57.0,68.0,73,2026-01-29 19:00:00
+REC00693,male,group D,some college,free/reduced,none,62.0,57.0,62,2026-01-29 20:00:00
+REC00694,male,group B,high school,standard,none,82.0,82.0,80,2026-01-29 21:00:00
+REC00695,female,group C,bachelor's degree,standard,none,65.0,72.0,74,2026-01-29 22:00:00
+REC00696,male,group D,master's degree,standard,none,80.0,80.0,72,2026-01-29 23:00:00
+REC00697,male,group D,some high school,free/reduced,completed,55.0,59.0,59,2026-01-30 00:00:00
+REC00698,male,group C,some college,free/reduced,none,58.0,57.0,54,2026-01-30 01:00:00
+REC00699,male,group E,some college,standard,none,53.0,55.0,48,2026-01-30 02:00:00
+REC00700,male,group C,associate's degree,free/reduced,completed,78.0,81.0,82,2026-01-30 03:00:00
+REC00701,male,group D,some college,standard,none,71.0,49.0,52,2026-01-30 04:00:00
+REC00702,female,group E,bachelor's degree,standard,none,37.0,45.0,38,2026-01-30 05:00:00
+REC00703,female,group B,master's degree,free/reduced,completed,58.0,76.0,78,2026-01-30 06:00:00
+REC00704,male,group E,some high school,standard,none,94.0,88.0,78,2026-01-30 07:00:00
+REC00705,female,group A,bachelor's degree,standard,none,51.0,49.0,51,2026-01-30 08:00:00
+REC00706,male,group B,bachelor's degree,free/reduced,none,48.0,51.0,46,2026-01-30 09:00:00
+REC00707,male,group B,some college,free/reduced,none,40.0,43.0,39,2026-01-30 10:00:00
+REC00708,female,group C,some college,standard,none,53.0,62.0,56,2026-01-30 11:00:00
+REC00709,female,group D,bachelor's degree,standard,completed,71.0,76.0,83,2026-01-30 12:00:00
+REC00710,female,group C,some college,standard,none,84.0,87.0,91,2026-01-30 13:00:00
+REC00711,male,group D,some college,free/reduced,none,63.0,61.0,60,2026-01-30 14:00:00
+REC00712,male,group D,bachelor's degree,standard,none,69.0,58.0,57,2026-01-30 15:00:00
+REC00713,male,group E,some high school,standard,completed,68.0,51.0,57,2026-01-30 16:00:00
+REC00714,female,group B,high school,standard,none,62.0,62.0,63,2026-01-30 17:00:00
+REC00715,male,group D,high school,free/reduced,none,69.0,70.0,67,2026-01-30 18:00:00
+REC00716,female,group C,associate's degree,standard,none,52.0,55.0,57,2026-01-30 19:00:00
+REC00717,female,group E,some college,standard,completed,66.0,74.0,73,2026-01-30 20:00:00
+REC00718,female,group C,some college,standard,none,83.0,83.0,90,2026-01-30 21:00:00
+REC00719,male,group D,associate's degree,standard,none,80.0,75.0,77,2026-01-30 22:00:00
+REC00720,female,group D,some high school,standard,none,65.0,82.0,81,2026-01-30 23:00:00
+REC00721,male,group D,some college,standard,completed,71.0,61.0,69,2026-01-31 00:00:00
+REC00722,male,group D,some college,free/reduced,none,62.0,57.0,62,2026-01-31 01:00:00
+REC00723,male,group E,master's degree,standard,none,90.0,85.0,84,2026-01-31 02:00:00
+REC00724,female,group C,some college,standard,none,55.0,69.0,65,2026-01-31 03:00:00
+REC00725,female,group B,some high school,standard,completed,32.0,51.0,44,2026-01-31 04:00:00
+REC00726,female,group D,bachelor's degree,standard,none,78.0,82.0,79,2026-01-31 05:00:00
+REC00727,male,group D,some high school,free/reduced,completed,55.0,59.0,59,2026-01-31 06:00:00
+REC00728,female,group D,associate's degree,standard,none,71.0,71.0,74,2026-01-31 07:00:00
+REC00729,male,group B,some high school,standard,completed,64.0,53.0,57,2026-01-31 08:00:00
+REC00730,male,group D,some high school,standard,none,69.0,66.0,61,2026-01-31 09:00:00
+REC00731,female,group D,high school,free/reduced,none,73.0,92.0,84,2026-01-31 10:00:00
+REC00732,male,group D,some college,standard,none,68.0,59.0,62,2026-01-31 11:00:00
+REC00733,female,group C,high school,free/reduced,none,35.0,53.0,46,2026-01-31 12:00:00
+REC00734,male,group B,some college,standard,none,66.0,65.0,60,2026-01-31 13:00:00
+REC00735,female,group B,some college,free/reduced,none,74.0,81.0,76,2026-01-31 14:00:00
+REC00736,male,group D,associate's degree,free/reduced,none,52.0,57.0,50,2026-01-31 15:00:00
+REC00737,female,group B,associate's degree,free/reduced,completed,68.0,77.0,80,2026-01-31 16:00:00
+REC00738,male,group B,associate's degree,standard,none,90.0,78.0,81,2026-01-31 17:00:00
+REC00739,male,group D,associate's degree,standard,none,81.0,71.0,73,2026-01-31 18:00:00
+REC00740,male,group D,associate's degree,standard,completed,67.0,54.0,63,2026-01-31 19:00:00
+REC00741,male,group D,bachelor's degree,free/reduced,completed,61.0,70.0,76,2026-01-31 20:00:00
+REC00742,male,group D,some high school,standard,completed,78.0,81.0,86,2026-01-31 21:00:00
+REC00743,male,group D,some high school,standard,none,84.0,84.0,80,2026-01-31 22:00:00
+REC00744,male,group C,bachelor's degree,standard,none,69.0,63.0,61,2026-01-31 23:00:00
+REC00745,female,group E,associate's degree,free/reduced,completed,57.0,68.0,73,2026-02-01 00:00:00
+REC00746,male,group C,some college,standard,none,59.0,60.0,58,2026-02-01 01:00:00
+REC00747,male,group E,associate's degree,standard,completed,62.0,61.0,58,2026-02-01 02:00:00
+REC00748,female,group C,bachelor's degree,standard,completed,59.0,64.0,75,2026-02-01 03:00:00
+REC00749,female,group C,associate's degree,free/reduced,completed,68.0,67.0,69,2026-02-01 04:00:00
+REC00750,male,group B,some college,free/reduced,none,60.0,60.0,60,2026-02-01 05:00:00
+REC00751,female,group D,some high school,free/reduced,none,48.0,54.0,53,2026-02-01 06:00:00
+REC00752,male,group C,associate's degree,free/reduced,none,73.0,68.0,66,2026-02-01 07:00:00
+REC00753,female,group C,some college,free/reduced,none,76.0,83.0,88,2026-02-01 08:00:00
+REC00754,male,group A,associate's degree,standard,none,67.0,57.0,53,2026-02-01 09:00:00
+REC00755,female,group C,some college,free/reduced,none,32.0,39.0,33,2026-02-01 10:00:00
+REC00756,male,group D,associate's degree,free/reduced,none,75.0,66.0,73,2026-02-01 11:00:00
+REC00757,female,group B,some college,free/reduced,completed,53.0,66.0,73,2026-02-01 12:00:00
+REC00758,female,group E,some high school,free/reduced,none,38.0,49.0,45,2026-02-01 13:00:00
+REC00759,male,group D,some college,standard,completed,65.0,77.0,74,2026-02-01 14:00:00
+REC00760,male,group C,some college,standard,none,53.0,39.0,37,2026-02-01 15:00:00
+REC00761,female,group C,master's degree,standard,completed,81.0,91.0,87,2026-02-01 16:00:00
+REC00762,female,group B,associate's degree,standard,none,40.0,48.0,50,2026-02-01 17:00:00
+REC00763,female,group E,high school,free/reduced,completed,57.0,75.0,73,2026-02-01 18:00:00
+REC00764,male,group A,associate's degree,standard,none,67.0,57.0,53,2026-02-01 19:00:00
+REC00765,female,group B,high school,standard,none,58.0,62.0,59,2026-02-01 20:00:00
+REC00766,female,group D,associate's degree,free/reduced,none,46.0,56.0,57,2026-02-01 21:00:00
+REC00767,male,group C,bachelor's degree,standard,completed,94.0,90.0,91,2026-02-01 22:00:00
+REC00768,male,group E,associate's degree,standard,none,76.0,71.0,67,2026-02-01 23:00:00
+REC00769,male,group D,some college,standard,completed,71.0,61.0,69,2026-02-02 00:00:00
+REC00770,female,group D,some high school,standard,none,80.0,90.0,82,2026-02-02 01:00:00
+REC00771,female,group A,high school,standard,completed,68.0,80.0,76,2026-02-02 02:00:00
+REC00772,female,group C,associate's degree,standard,none,40.0,59.0,51,2026-02-02 03:00:00
+REC00773,male,group C,some college,standard,none,76.0,78.0,75,2026-02-02 04:00:00
+REC00774,female,group C,associate's degree,standard,completed,96.0,96.0,99,2026-02-02 05:00:00
+REC00775,male,group C,master's degree,standard,completed,91.0,85.0,85,2026-02-02 06:00:00
+REC00776,female,group D,some college,standard,completed,75.0,77.0,83,2026-02-02 07:00:00
+REC00777,female,group A,some high school,standard,completed,59.0,85.0,80,2026-02-02 08:00:00
+REC00778,female,group D,some high school,standard,none,51.0,63.0,61,2026-02-02 09:00:00
+REC00779,male,group C,bachelor's degree,standard,none,69.0,63.0,61,2026-02-02 10:00:00
+REC00780,male,group C,master's degree,standard,none,71.0,67.0,67,2026-02-02 11:00:00
+REC00781,male,group C,some high school,standard,none,57.0,61.0,54,2026-02-02 12:00:00
+REC00782,female,group D,some high school,standard,completed,80.0,92.0,88,2026-02-02 13:00:00
+REC00783,female,group C,some college,standard,completed,88.0,93.0,93,2026-02-02 14:00:00
+REC00784,male,group B,associate's degree,standard,completed,91.0,89.0,92,2026-02-02 15:00:00
+REC00785,female,group D,master's degree,standard,none,55.0,64.0,70,2026-02-02 16:00:00
+REC00786,female,group C,some college,standard,none,54.0,64.0,65,2026-02-02 17:00:00
+REC00787,female,group E,master's degree,free/reduced,none,56.0,72.0,65,2026-02-02 18:00:00
+REC00788,male,group E,some college,standard,completed,85.0,75.0,68,2026-02-02 19:00:00
+REC00789,female,group D,master's degree,standard,none,64.0,63.0,66,2026-02-02 20:00:00
+REC00790,female,group B,high school,standard,none,65.0,81.0,73,2026-02-02 21:00:00
+REC00791,male,group C,associate's degree,free/reduced,completed,78.0,81.0,82,2026-02-02 22:00:00
+REC00792,female,group C,associate's degree,free/reduced,none,53.0,61.0,62,2026-02-02 23:00:00
+REC00793,female,group B,some high school,free/reduced,completed,74.0,90.0,88,2026-02-03 00:00:00
+REC00794,male,group C,high school,standard,none,62.0,67.0,58,2026-02-03 01:00:00
+REC00795,female,group C,high school,standard,none,61.0,72.0,70,2026-02-03 02:00:00
+REC00796,male,group B,associate's degree,free/reduced,none,67.0,62.0,60,2026-02-03 03:00:00
+REC00797,female,group E,associate's degree,standard,none,68.0,76.0,67,2026-02-03 04:00:00
+REC00798,female,group E,bachelor's degree,standard,none,100.0,100.0,100,2026-02-03 05:00:00
+REC00799,male,group C,high school,standard,none,71.0,66.0,65,2026-02-03 06:00:00
+REC00800,female,group A,some high school,free/reduced,none,59.0,73.0,69,2026-02-03 07:00:00
+REC00801,female,group B,high school,standard,none,65.0,81.0,73,2026-02-03 08:00:00
+REC00802,male,group D,some high school,free/reduced,none,56.0,54.0,52,2026-02-03 09:00:00
+REC00803,female,group C,some high school,standard,completed,76.0,87.0,85,2026-02-03 10:00:00
+REC00804,female,group C,associate's degree,standard,completed,57.0,77.0,80,2026-02-03 11:00:00
+REC00805,male,group D,associate's degree,standard,none,81.0,71.0,73,2026-02-03 12:00:00
+REC00806,female,group B,master's degree,standard,none,77.0,90.0,84,2026-02-03 13:00:00
+REC00807,female,group D,master's degree,standard,none,64.0,63.0,66,2026-02-03 14:00:00
+REC00808,female,group D,associate's degree,free/reduced,completed,77.0,89.0,98,2026-02-03 15:00:00
+REC00809,male,group E,some high school,free/reduced,completed,73.0,67.0,59,2026-02-03 16:00:00
+REC00810,female,group C,high school,free/reduced,completed,59.0,71.0,65,2026-02-03 17:00:00
+REC00811,female,group E,associate's degree,free/reduced,none,50.0,56.0,54,2026-02-03 18:00:00
+REC00812,female,group D,associate's degree,standard,none,64.0,76.0,74,2026-02-03 19:00:00
+REC00813,male,group B,some college,standard,completed,62.0,66.0,68,2026-02-03 20:00:00
+REC00814,female,group D,some college,free/reduced,completed,70.0,78.0,78,2026-02-03 21:00:00
+REC00815,female,group C,some college,free/reduced,none,35.0,44.0,43,2026-02-03 22:00:00
+REC00816,male,group E,high school,standard,none,73.0,64.0,57,2026-02-03 23:00:00
+REC00817,male,group B,some college,free/reduced,completed,59.0,65.0,66,2026-02-04 00:00:00
+REC00818,female,group D,master's degree,standard,none,87.0,100.0,100,2026-02-04 01:00:00
+REC00819,female,group C,some high school,free/reduced,completed,50.0,60.0,60,2026-02-04 02:00:00
+REC00820,female,group D,some college,free/reduced,none,77.0,86.0,86,2026-02-04 03:00:00
+REC00821,female,group C,some high school,standard,none,69.0,73.0,73,2026-02-04 04:00:00
+REC00822,female,group C,some high school,free/reduced,completed,50.0,60.0,60,2026-02-04 05:00:00
+REC00823,male,group B,some high school,standard,completed,51.0,54.0,41,2026-02-04 06:00:00
+REC00824,male,group C,some high school,free/reduced,completed,51.0,56.0,53,2026-02-04 07:00:00
+REC00825,male,group A,some college,standard,completed,100.0,96.0,86,2026-02-04 08:00:00
+REC00826,female,group C,bachelor's degree,standard,none,65.0,72.0,74,2026-02-04 09:00:00
+REC00827,female,group D,high school,standard,none,67.0,72.0,74,2026-02-04 10:00:00
+REC00828,female,group B,some high school,free/reduced,completed,63.0,78.0,79,2026-02-04 11:00:00
+REC00829,female,group C,some college,standard,completed,71.0,71.0,80,2026-02-04 12:00:00
+REC00830,male,group C,high school,standard,none,70.0,70.0,65,2026-02-04 13:00:00
+REC00831,male,group C,associate's degree,standard,none,85.0,76.0,71,2026-02-04 14:00:00
+REC00832,male,group D,high school,free/reduced,completed,73.0,68.0,66,2026-02-04 15:00:00
+REC00833,male,group C,some college,free/reduced,none,65.0,58.0,49,2026-02-04 16:00:00
+REC00834,male,group A,high school,standard,none,57.0,43.0,47,2026-02-04 17:00:00
+REC00835,male,group C,some high school,standard,none,62.0,64.0,55,2026-02-04 18:00:00
+REC00836,female,group B,high school,standard,none,66.0,72.0,70,2026-02-04 19:00:00
+REC00837,male,group C,high school,standard,none,90.0,75.0,69,2026-02-04 20:00:00
+REC00838,female,group B,some college,free/reduced,none,45.0,53.0,55,2026-02-04 21:00:00
+REC00839,female,group A,master's degree,standard,none,50.0,53.0,58,2026-02-04 22:00:00
+REC00840,male,group D,bachelor's degree,free/reduced,none,50.0,42.0,48,2026-02-04 23:00:00
+REC00841,male,group B,bachelor's degree,free/reduced,none,88.0,75.0,76,2026-02-05 00:00:00
+REC00842,male,group C,associate's degree,free/reduced,none,77.0,67.0,64,2026-02-05 01:00:00
+REC00843,male,group E,bachelor's degree,standard,completed,70.0,64.0,70,2026-02-05 02:00:00
+REC00844,female,group D,associate's degree,standard,none,74.0,81.0,83,2026-02-05 03:00:00
+REC00845,female,group B,associate's degree,standard,none,71.0,83.0,78,2026-02-05 04:00:00
+REC00846,female,group B,associate's degree,standard,none,71.0,83.0,78,2026-02-05 05:00:00
+REC00847,female,group E,high school,free/reduced,completed,66.0,74.0,78,2026-02-05 06:00:00
+REC00848,male,group E,associate's degree,free/reduced,completed,77.0,69.0,68,2026-02-05 07:00:00
+REC00849,female,group C,some high school,standard,none,77.0,91.0,88,2026-02-05 08:00:00
+REC00850,male,group C,some high school,standard,none,75.0,72.0,62,2026-02-05 09:00:00
+REC00851,female,group B,high school,free/reduced,none,8.0,24.0,23,2026-02-05 10:00:00
+REC00852,male,group C,some high school,standard,completed,76.0,80.0,73,2026-02-05 11:00:00
+REC00853,female,group C,some high school,free/reduced,completed,65.0,76.0,75,2026-02-05 12:00:00
+REC00854,male,group B,some college,standard,none,54.0,52.0,51,2026-02-05 13:00:00
+REC00855,female,group B,some high school,standard,none,67.0,89.0,82,2026-02-05 14:00:00
+REC00856,male,group D,associate's degree,standard,none,80.0,75.0,69,2026-02-05 15:00:00
+REC00857,male,group D,some high school,standard,none,75.0,74.0,69,2026-02-05 16:00:00
+REC00858,male,group D,associate's degree,standard,none,52.0,55.0,49,2026-02-05 17:00:00
+REC00859,male,group D,associate's degree,standard,completed,81.0,72.0,77,2026-02-05 18:00:00
+REC00860,male,group C,some high school,standard,completed,67.0,73.0,68,2026-02-05 19:00:00
+REC00861,female,group E,associate's degree,standard,none,68.0,76.0,67,2026-02-05 20:00:00
+REC00862,female,group D,high school,free/reduced,completed,65.0,61.0,71,2026-02-05 21:00:00
+REC00863,female,group C,bachelor's degree,standard,completed,79.0,92.0,89,2026-02-05 22:00:00
+REC00864,female,group B,some high school,free/reduced,completed,52.0,67.0,72,2026-02-05 23:00:00
+REC00865,male,group C,master's degree,standard,completed,91.0,85.0,85,2026-02-06 00:00:00
+REC00866,female,group D,associate's degree,standard,completed,57.0,78.0,79,2026-02-06 01:00:00
+REC00867,female,group C,some high school,standard,none,77.0,91.0,88,2026-02-06 02:00:00
+REC00868,female,group A,high school,standard,completed,75.0,82.0,79,2026-02-06 03:00:00
+REC00869,male,group D,some college,free/reduced,none,69.0,66.0,60,2026-02-06 04:00:00
+REC00870,male,group C,associate's degree,free/reduced,none,55.0,61.0,54,2026-02-06 05:00:00
+REC00871,female,group D,bachelor's degree,standard,none,79.0,89.0,89,2026-02-06 06:00:00
+REC00872,female,group D,some college,free/reduced,none,65.0,81.0,77,2026-02-06 07:00:00
+REC00873,female,group D,some college,standard,none,51.0,58.0,54,2026-02-06 08:00:00
+REC00874,male,group E,some college,standard,none,83.0,80.0,73,2026-02-06 09:00:00
+REC00875,female,group A,bachelor's degree,standard,none,59.0,72.0,70,2026-02-06 10:00:00
+REC00876,female,group D,master's degree,free/reduced,none,40.0,59.0,54,2026-02-06 11:00:00
+REC00877,male,group A,associate's degree,standard,completed,97.0,92.0,86,2026-02-06 12:00:00
+REC00878,male,group D,associate's degree,standard,none,72.0,79.0,74,2026-02-06 13:00:00
+REC00879,female,group C,high school,free/reduced,none,62.0,67.0,64,2026-02-06 14:00:00
+REC00880,male,group D,some college,standard,none,67.0,64.0,70,2026-02-06 15:00:00
+REC00881,female,group C,some college,free/reduced,none,76.0,83.0,88,2026-02-06 16:00:00
+REC00882,female,group A,high school,standard,none,61.0,68.0,63,2026-02-06 17:00:00
+REC00883,male,group B,high school,standard,none,47.0,46.0,42,2026-02-06 18:00:00
+REC00884,female,group C,some college,standard,completed,70.0,89.0,88,2026-02-06 19:00:00
+REC00885,male,group E,some high school,standard,completed,87.0,84.0,76,2026-02-06 20:00:00
+REC00886,female,group E,some college,free/reduced,none,53.0,58.0,57,2026-02-06 21:00:00
+REC00887,male,group D,high school,standard,none,88.0,78.0,75,2026-02-06 22:00:00
+REC00888,male,group D,some college,standard,completed,77.0,62.0,62,2026-02-06 23:00:00
+REC00889,female,group C,some high school,standard,none,69.0,75.0,78,2026-02-07 00:00:00
+REC00890,male,group C,bachelor's degree,standard,none,69.0,63.0,61,2026-02-07 01:00:00
+REC00891,female,group D,bachelor's degree,standard,none,65.0,67.0,62,2026-02-07 02:00:00
+REC00892,female,group D,associate's degree,free/reduced,completed,42.0,61.0,58,2026-02-07 03:00:00
+REC00893,male,group D,bachelor's degree,standard,none,69.0,58.0,57,2026-02-07 04:00:00
+REC00894,female,group B,high school,free/reduced,none,8.0,24.0,23,2026-02-07 05:00:00
+REC00895,male,group B,some college,standard,completed,87.0,84.0,86,2026-02-07 06:00:00
+REC00896,female,group C,some college,standard,none,58.0,59.0,66,2026-02-07 07:00:00
+REC00897,female,group C,bachelor's degree,standard,none,86.0,92.0,87,2026-02-07 08:00:00
+REC00898,female,group C,some high school,free/reduced,completed,71.0,84.0,87,2026-02-07 09:00:00
+REC00899,female,group D,some college,free/reduced,completed,58.0,63.0,73,2026-02-07 10:00:00
+REC00900,female,group E,bachelor's degree,standard,none,37.0,45.0,38,2026-02-07 11:00:00
+REC00901,male,group C,some college,standard,none,76.0,78.0,75,2026-02-07 12:00:00
+REC00902,female,group B,associate's degree,standard,none,53.0,58.0,65,2026-02-07 13:00:00
+REC00903,male,group B,some high school,standard,completed,61.0,56.0,56,2026-02-07 14:00:00
+REC00904,female,group E,associate's degree,standard,none,51.0,51.0,54,2026-02-07 15:00:00
+REC00905,female,group E,bachelor's degree,standard,none,100.0,100.0,100,2026-02-07 16:00:00
+REC00906,female,group D,associate's degree,free/reduced,completed,42.0,61.0,58,2026-02-07 17:00:00
+REC00907,male,group E,some college,standard,completed,84.0,83.0,78,2026-02-07 18:00:00
+REC00908,female,group C,associate's degree,standard,none,63.0,67.0,70,2026-02-07 19:00:00
+REC00909,female,group C,some college,free/reduced,completed,45.0,73.0,70,2026-02-07 20:00:00
+REC00910,male,group C,high school,free/reduced,none,27.0,34.0,36,2026-02-07 21:00:00
+REC00911,male,group B,high school,standard,none,52.0,48.0,49,2026-02-07 22:00:00
+REC00912,female,group D,associate's degree,standard,none,65.0,69.0,70,2026-02-07 23:00:00
+REC00913,female,group D,some high school,standard,none,80.0,90.0,82,2026-02-08 00:00:00
+REC00914,female,group B,high school,free/reduced,none,8.0,24.0,23,2026-02-08 01:00:00
+REC00915,male,group A,some high school,standard,none,71.0,62.0,50,2026-02-08 02:00:00
+REC00916,female,group E,bachelor's degree,standard,none,100.0,100.0,100,2026-02-08 03:00:00
+REC00917,female,group D,associate's degree,standard,none,82.0,95.0,89,2026-02-08 04:00:00
+REC00918,male,group C,bachelor's degree,standard,completed,91.0,81.0,79,2026-02-08 05:00:00
+REC00919,male,group D,high school,standard,none,54.0,52.0,52,2026-02-08 06:00:00
+REC00920,female,group B,high school,free/reduced,completed,67.0,80.0,81,2026-02-08 07:00:00
+REC00921,male,group B,associate's degree,standard,completed,82.0,84.0,78,2026-02-08 08:00:00
+REC00922,female,group C,some college,standard,none,53.0,62.0,56,2026-02-08 09:00:00
+REC00923,male,group D,some college,free/reduced,none,69.0,66.0,60,2026-02-08 10:00:00
+REC00924,female,group C,some college,free/reduced,none,22.0,39.0,33,2026-02-08 11:00:00
+REC00925,female,group B,high school,standard,none,65.0,64.0,62,2026-02-08 12:00:00
+REC00926,male,group B,high school,standard,none,82.0,82.0,80,2026-02-08 13:00:00
+REC00927,male,group D,associate's degree,free/reduced,completed,79.0,82.0,80,2026-02-08 14:00:00
+REC00928,male,group D,some high school,free/reduced,none,56.0,54.0,52,2026-02-08 15:00:00
+REC00929,male,group D,some college,standard,none,68.0,59.0,62,2026-02-08 16:00:00
+REC00930,female,group B,some college,free/reduced,completed,48.0,56.0,58,2026-02-08 17:00:00
+REC00931,female,group D,high school,standard,none,51.0,66.0,62,2026-02-08 18:00:00
+REC00932,male,group C,high school,free/reduced,none,66.0,66.0,59,2026-02-08 19:00:00
+REC00933,male,group C,associate's degree,standard,completed,78.0,77.0,77,2026-02-08 20:00:00
+REC00934,female,group D,some college,standard,completed,69.0,79.0,81,2026-02-08 21:00:00
+REC00935,female,group A,some high school,free/reduced,none,59.0,73.0,69,2026-02-08 22:00:00
+REC00936,male,group C,master's degree,free/reduced,completed,72.0,66.0,72,2026-02-08 23:00:00
+REC00937,male,group B,some college,free/reduced,none,60.0,60.0,60,2026-02-09 00:00:00
+REC00938,female,group D,bachelor's degree,standard,completed,68.0,75.0,81,2026-02-09 01:00:00
+REC00939,male,group B,some college,free/reduced,none,54.0,54.0,45,2026-02-09 02:00:00
+REC00940,male,group C,master's degree,standard,none,79.0,78.0,77,2026-02-09 03:00:00
+REC00941,female,group C,associate's degree,standard,none,49.0,53.0,53,2026-02-09 04:00:00
+REC00942,female,group C,high school,standard,none,54.0,59.0,62,2026-02-09 05:00:00
+REC00943,female,group C,bachelor's degree,free/reduced,completed,47.0,62.0,66,2026-02-09 06:00:00
+REC00944,female,group B,associate's degree,standard,completed,90.0,90.0,91,2026-02-09 07:00:00
+REC00945,female,group A,bachelor's degree,standard,none,51.0,49.0,51,2026-02-09 08:00:00
+REC00946,female,group C,some college,standard,none,55.0,69.0,65,2026-02-09 09:00:00
+REC00947,female,group D,some college,free/reduced,none,49.0,65.0,61,2026-02-09 10:00:00
+REC00948,male,group D,bachelor's degree,free/reduced,completed,74.0,79.0,75,2026-02-09 11:00:00
+REC00949,female,group D,some college,free/reduced,none,49.0,58.0,60,2026-02-09 12:00:00
+REC00950,female,group C,some high school,free/reduced,none,65.0,86.0,80,2026-02-09 13:00:00
+REC00951,male,group C,associate's degree,free/reduced,completed,43.0,45.0,50,2026-02-09 14:00:00
+REC00952,female,group C,associate's degree,standard,completed,74.0,75.0,83,2026-02-09 15:00:00
+REC00953,female,group A,associate's degree,standard,none,82.0,93.0,93,2026-02-09 16:00:00
+REC00954,male,group C,some high school,free/reduced,none,69.0,71.0,65,2026-02-09 17:00:00
+REC00955,female,group B,some high school,standard,completed,32.0,51.0,44,2026-02-09 18:00:00
+REC00956,male,group D,some college,free/reduced,completed,69.0,60.0,63,2026-02-09 19:00:00
+REC00957,female,group C,some high school,standard,completed,59.0,54.0,67,2026-02-09 20:00:00
+REC00958,male,group D,some high school,standard,none,84.0,84.0,80,2026-02-09 21:00:00
+REC00959,male,group C,some high school,standard,completed,78.0,72.0,69,2026-02-09 22:00:00
+REC00960,male,group E,some college,standard,completed,84.0,83.0,78,2026-02-09 23:00:00
+REC00961,male,group D,bachelor's degree,standard,none,54.0,49.0,47,2026-02-10 00:00:00
+REC00962,female,group D,high school,free/reduced,completed,52.0,57.0,56,2026-02-10 01:00:00
+REC00963,female,group D,high school,free/reduced,none,39.0,52.0,46,2026-02-10 02:00:00
+REC00964,female,group C,high school,free/reduced,none,34.0,42.0,39,2026-02-10 03:00:00
+REC00965,female,group E,high school,free/reduced,completed,57.0,75.0,73,2026-02-10 04:00:00
+REC00966,female,group C,some college,standard,none,54.0,64.0,65,2026-02-10 05:00:00
+REC00967,female,group C,high school,standard,none,29.0,29.0,30,2026-02-10 06:00:00
+REC00968,male,group C,associate's degree,standard,none,83.0,72.0,78,2026-02-10 07:00:00
+REC00969,male,group D,high school,free/reduced,none,69.0,70.0,67,2026-02-10 08:00:00
+REC00970,female,group D,associate's degree,standard,none,74.0,81.0,83,2026-02-10 09:00:00
+REC00971,male,group C,high school,free/reduced,completed,40.0,46.0,50,2026-02-10 10:00:00
+REC00972,male,group D,some college,standard,none,68.0,59.0,62,2026-02-10 11:00:00
+REC00973,male,group D,associate's degree,standard,none,80.0,68.0,72,2026-02-10 12:00:00
+REC00974,female,group B,associate's degree,standard,completed,90.0,90.0,91,2026-02-10 13:00:00
+REC00975,male,group C,associate's degree,free/reduced,none,73.0,68.0,66,2026-02-10 14:00:00
+REC00976,female,group E,master's degree,free/reduced,none,45.0,56.0,54,2026-02-10 15:00:00
+REC00977,male,group C,associate's degree,free/reduced,completed,78.0,81.0,82,2026-02-10 16:00:00
+REC00978,female,group C,some college,standard,none,53.0,62.0,56,2026-02-10 17:00:00
+REC00979,female,group B,bachelor's degree,standard,none,52.0,65.0,69,2026-02-10 18:00:00
+REC00980,male,group B,associate's degree,standard,none,48.0,43.0,45,2026-02-10 19:00:00
+REC00981,female,group A,some high school,standard,none,48.0,66.0,65,2026-02-10 20:00:00
+REC00982,male,group A,bachelor's degree,standard,completed,87.0,84.0,87,2026-02-10 21:00:00
+REC00983,male,group C,high school,standard,completed,72.0,67.0,64,2026-02-10 22:00:00
+REC00984,female,group E,high school,free/reduced,none,64.0,62.0,68,2026-02-10 23:00:00
+REC00985,female,group C,bachelor's degree,free/reduced,none,44.0,63.0,62,2026-02-11 00:00:00
+REC00986,female,group D,some college,standard,completed,85.0,86.0,98,2026-02-11 01:00:00
+REC00987,female,group E,bachelor's degree,standard,none,37.0,45.0,38,2026-02-11 02:00:00
+REC00988,female,group D,master's degree,standard,completed,77.0,82.0,91,2026-02-11 03:00:00
+REC00989,male,group E,associate's degree,standard,none,89.0,76.0,74,2026-02-11 04:00:00
+REC00990,female,group B,some college,standard,none,19.0,38.0,32,2026-02-11 05:00:00
+REC00991,female,group B,high school,standard,completed,69.0,76.0,74,2026-02-11 06:00:00
+REC00992,male,group C,master's degree,standard,none,79.0,72.0,69,2026-02-11 07:00:00
+REC00993,male,group C,some high school,free/reduced,completed,59.0,69.0,65,2026-02-11 08:00:00
+REC00994,female,group C,high school,standard,none,61.0,72.0,70,2026-02-11 09:00:00
+REC00995,female,group C,associate's degree,standard,none,62.0,74.0,70,2026-02-11 10:00:00
+REC00996,male,group B,associate's degree,free/reduced,completed,69.0,70.0,63,2026-02-11 11:00:00
+REC00997,male,group C,some high school,free/reduced,completed,56.0,61.0,60,2026-02-11 12:00:00
+REC00998,female,group B,high school,standard,none,58.0,62.0,59,2026-02-11 13:00:00
+REC00999,female,group D,some high school,free/reduced,none,48.0,54.0,53,2026-02-11 14:00:00
+REC01000,male,group D,some high school,free/reduced,none,62.0,49.0,52,2026-02-11 15:00:00
+REC00001,female,group D,some high school,standard,none,78.0,86.0,82,2026-01-01 00:00:00
+REC00002,female,group C,bachelor's degree,free/reduced,none,67.0,78.0,79,2026-01-01 01:00:00
+REC00003,female,group B,some high school,standard,none,78.0,79.0,79,2026-01-01 02:00:00
+REC00004,male,group C,high school,standard,none,75.0,56.0,51,2026-01-01 03:00:00
+REC00005,female,group A,some high school,free/reduced,none,52.0,59.0,50,2026-01-01 04:00:00
+REC00006,male,group B,high school,standard,completed,57.0,49.0,46,2026-01-01 05:00:00
+REC00007,female,group C,some college,standard,none,78.0,80.0,82,2026-01-01 06:00:00
+REC00008,female,group A,bachelor's degree,standard,none,64.0,72.0,70,2026-01-01 07:00:00
+REC00009,female,group D,some college,free/reduced,none,70.0,81.0,77,2026-01-01 08:00:00
+REC00010,female,group B,some college,standard,none,84.0,86.0,92,2026-01-01 09:00:00
+INVALID_0000,,,high school,,none,,,51,
+INVALID_0001,,,some high school,,none,,,50,
+INVALID_0002,,,high school,,completed,,,46,
+INVALID_0003,,,some college,,none,,,82,
+INVALID_0004,,,bachelor's degree,,none,,,70,
+INVALID_0005,,,some college,,none,,,77,
+INVALID_0006,,,some college,,none,,,92,
+INVALID_0007,,,some high school,,completed,,,60,
